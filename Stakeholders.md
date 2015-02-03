@@ -1,1 +1,0 @@
-Gary O’Neall is a definite stakeholder, as well as anyone else in the Open Source Software community who uses Eclipse for their development. Essentially, anyone who is going to use OSS in any sort of development in Eclipse will benefit greatly by having an SPDX document covering all the licensing that accompanies the OSS they have used.
