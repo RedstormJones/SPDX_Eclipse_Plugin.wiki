@@ -1,5 +1,3 @@
-Welcome to the **SPDX Eclipse Plugin** Wiki 
-
 This wiki is the main source of documentation for developers working with (or contributing to) the SPDX Eclipse Plugin project.
 
 |Technical Documentation|
