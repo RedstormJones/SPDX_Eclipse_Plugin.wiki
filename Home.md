@@ -1,7 +1,7 @@
 SPDX Eclipse Plugin Wiki
 ------------------------
 
-This wiki is the home for documentation relative to the SPDX Eclipse Plugin.
+This wiki is the home for documentation for the SPDX Eclipse Plugin.  Please select a category below to view documents that are relative.
 
 |Technical Documentation|
 | ------- |
