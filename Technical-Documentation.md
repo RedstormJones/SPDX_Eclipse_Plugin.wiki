@@ -1,7 +1,6 @@
 System Specifications
 ---------------
 
-- Description
 - Service Request 
 - Stakeholders
 - Communication Management Plan 
