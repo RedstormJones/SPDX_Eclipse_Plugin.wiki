@@ -1,7 +1,7 @@
 SPDX Eclipse Plugin Wiki
 ------------------------
 
-This wiki is the main source of documentation for developers working with (or contributing to) the SPDX Eclipse Plugin project.
+This wiki is the home for documentation relative to the SPDX Eclipse Plugin.
 
 |Technical Documentation|
 | ------- |
