@@ -12,7 +12,7 @@ Following the agile scrum methodology, our project team will have four types of 
 | ---- | ---- | ---- | ---- |
 | Status | <ul><li>Project Status</li><li>Issues and Challenges</li></ul> | In-Person | 2x / Week |
 | Backlog Refinement | <ul><li>Backlog Grooming</li></ul> | In-Person | Weekly | 
-| Milestone Refinement | <ul><li>Project Status</li><li>Milestone Grooming</li></ul> | In-Person | Bi-Weekly |
+| Milestone Refinement | <ul><li>Milestone Status</li><li>Milestone Grooming</li></ul> | In-Person | Bi-Weekly |
 | Retrospective | | In-Person | Monthly |
 
 Outside of team meetings, the project team may also communicate by exchanging emails for an immediate response.
