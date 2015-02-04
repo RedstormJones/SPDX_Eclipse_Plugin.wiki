@@ -26,7 +26,7 @@ Implementation Strategy
  - [Milestone 3 (April 6th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-3)
  - [Milestone 4 (April 29th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-4)
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data-Flow-Diagram)
-- [Data Base & Data Store Structures]() 
+- [Data Base & Data Store Structures](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database) 
 
 Stakeholders
 -------------
