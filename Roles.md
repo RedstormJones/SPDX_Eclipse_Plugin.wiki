@@ -15,4 +15,4 @@ As listed below are the current project team members and their respective roles 
 
 | Project Manager | Systems Architect | Developer | Software Quality Analyst | User Experience Designer |
 | ---- | ---- | ---- | ---- | ---- |
-| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Structure</li><li>Organization</li></ul> | <ul><li>Implementation</li></ul> | <ul><li>Analyze</li></ul> | <ul><li>Design</li></ul> |
+| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Structure</li><li>Organization</li></ul> | <ul><li>Implementation</li></ul> | <ul><li>Analyze</li><li>Verify</li></ul> | <ul><li>Design</li></ul> |
