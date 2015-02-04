@@ -9,7 +9,7 @@ Functionality
 License
 ---------
 
-- [Documentation]()
+- [Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Documentation-License)
 - [Source Code]()
 
 Copyright
