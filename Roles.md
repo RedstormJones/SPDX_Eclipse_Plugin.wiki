@@ -1,4 +1,4 @@
-As listed below are the current project team members and their respective roles for the project:
+Listed below are the current project team members and their respective roles and roles responsibility for the project:
 
 - Tyler Filkins ([TCF-30](https://github.com/TCF-30))
  - Systems Architect
