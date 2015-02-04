@@ -23,5 +23,5 @@ Secondary Stakeholders
 Primary Stakeholders
 --------------------
 
-- Eclipse IDE Developers
- - 
+- Eclipse IDE Users
+ - Some individuals who develop projects using the Eclipse IDE may be directly impacted by the SPDX Eclipse Plugin.  This would be true if the individuals have an general interest in licensing their code or about software compliance.
