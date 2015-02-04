@@ -10,7 +10,7 @@ Following the agile scrum methodology, our project team will have four types of 
 
 | Topic | Information | Media | Frequency |
 | ---- | ---- | ---- | ---- |
-| Status | <ul><li>Project Status/li><li>Issues and Challenges</li></ul> | In-Person | 2x / Week |
+| Status | <ul><li>Project Status</li><li>Issues and Challenges</li></ul> | In-Person | 2x / Week |
 | Backlog Refinement | Backlog Grooming | In-Person | Weekly | 
 | Milestone Refinement | Project Status, Milestone Grooming | In-Person | Bi-Weekly |
 | Retrospective | | In-Person | Monthly |
