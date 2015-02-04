@@ -1,1 +1,4 @@
+Change Log
+----------
+
 The [README.md] (https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md) file for the [Eclipse SPDX Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) includes a section titled, version.  Once version 1.0 and subsequent versions of the SPDX Eclipse Plugin have been released, versioning information such as descriptions of new features and bug fixes implemented for that version will be included in this section.  As noted in the [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles) page, versioning information will be compiled by the Project Manager using information from the [Issue Tracker](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues), after every successful release of the plugin.
