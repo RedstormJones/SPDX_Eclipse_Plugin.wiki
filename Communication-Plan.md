@@ -18,4 +18,4 @@ Following the agile scrum methodology, our project team will have four types of 
 | Milestone Refinement | Project Status, Milestone Grooming | In-Person | Bi-Weekly |
 | Retrospective | | In-Person | Monthly |
 
- the follow Most of the contact is going to be by emails exchange. The team's meetings are basically going to occur two times per week (one virtually and one in person after class) or as needed. The relationship between the team and the community is going to occur especially through the Stakeholders, which can represent the community involved. The use of forums can be applied as well, like the Eclipse Community Forums (https://eclipse.org/forums/index.php/f/14/), for example.
+Outside of team meetings, the project team may also communicate by exchanging emails for an immediate response.
