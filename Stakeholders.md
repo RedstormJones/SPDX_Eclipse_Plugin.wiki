@@ -1,7 +1,7 @@
-The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders that can significantly influence the plugins outcome and also some secondary stakeholders that are indirectly affected by the outcome of the plugin. 
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders that can significantly influence the plugins outcome and also some secondary stakeholders that are indirectly affected and primary stakeholders that are directly impacted, by the outcome of the plugin.
 
 Key Stakeholders
----------------
+----------------
 
 - Gary O’Neall ([goneall](https://github.com/goneall))
  - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a key stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and software compliance.
@@ -11,7 +11,12 @@ Key Stakeholders
  - As co-chair of the Linux Foundation's SPDX working group, Kate Stewart is also a key stakeholder for the SPDX Eclipse Plugin because of her continued involvement throughout the lifecycle of SPDX.
 
 Secondary Stakeholders
----------------
+----------------------
 
-- Sameer Ahmed, a technical staff member at Wind River Systems is a stakeholder because of his continued development contributions to SDPX.
-- Finally, businesses such as [Black Duck](https://www.blackducksoftware.com/about) and [Source Auditor](http://www.sourceauditor.com/About-us.php) are also stakeholders because of their work in software compliance.
+- [Black Duck](https://www.blackducksoftware.com/about) 
+- [Source Auditor](http://www.sourceauditor.com/About-us.php)
+- [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
+
+Primary Stakeholders
+--------------------
+
