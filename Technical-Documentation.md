@@ -34,6 +34,6 @@ Stakeholders
 
 Team Members
 ---------
-- [Roles]()
+- [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Team-Member-Roles)
 - [Communication Plan]() 
 - [Change Log]()
