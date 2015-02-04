@@ -18,9 +18,10 @@ Secondary Stakeholders
 - [Black Duck](https://www.blackducksoftware.com/about)
  - Heavily involved in software compliance and also actively contributing to SPDX, Black Duck, is a secondary stakeholder and may not be impacted by the SPDX Eclipse Plugin. 
 - [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
- - 
+ - Many individuals that contribute to the Linux Foundation's SPDX workgroup may be indirectly impacted to use the SPDX Eclipse Plugin when solving complex problems for the workgroup, hence the workgroup is a secondary stakeholder.
 
 Primary Stakeholders
 --------------------
 
 - Eclipse IDE Developers
+ - 
