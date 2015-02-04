@@ -14,4 +14,4 @@ As listed below are the current project team members and their respective roles 
 
 | Project Manager | Systems Architect | Developer | Software Quality Analyst |
 | ---- | ---- | ---- | ---- |
-| <ul><li>Define and clarify project scope</li><li>Determine organizational structure of the project team</li><li>Identify roles and positions</li><li>Set team direction</li><li>Motivate team members</li><li>Assign work</li><li>Track project progress</li><li>Define project baselines</li></ul> | <ul><li></li></ul> | <ul><li></li></ul> | <ul><li></li></ul> |
+| <ul><li>Project Planning</li><li>Project Organization</li><li>Project Lead</li><li>Project Control</li></ul> | <ul><li></li></ul> | <ul><li></li></ul> | <ul><li></li></ul> |
