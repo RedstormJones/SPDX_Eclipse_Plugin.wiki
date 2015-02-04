@@ -6,6 +6,7 @@ As listed below are the current project team members and their respective roles 
 - Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
  - Project Manager
  - Developer
+ - User Experience Designer
 - Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
  - Software Quality Analyst
  - Developer
