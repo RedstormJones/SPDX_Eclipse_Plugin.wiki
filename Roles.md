@@ -1,1 +1,17 @@
-Hello!
+As listed below are the current project team members and their respective roles for the project:
+
+- Tyler Filkins ([TCF-30](https://github.com/TCF-30))
+ - Systems Architect
+ - Developer
+- Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
+ - Project Manager
+ - Developer
+- Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
+ - Software Quality Analyst
+ - Developer
+
+#### Role Responsibilities
+
+| Project Manager | Systems Architect | Developer | Software Quality Analyst |
+| ---- | ---- | ---- | ---- |
+| <ul><li></li></ul> | <ul><li></li></ul> | <ul><li></li></ul> | <ul><li></li></ul> |
