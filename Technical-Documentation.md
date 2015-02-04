@@ -10,7 +10,7 @@ License
 ---------
 
 - [Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Documentation-License)
-- [Source Code]()
+- [Source Code](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Source-Code-License)
 
 Copyright
 ---------
