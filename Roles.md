@@ -15,4 +15,4 @@ As listed below are the current project team members and their respective roles 
 
 | Project Manager | Systems Architect | Developer | Software Quality Analyst |
 | ---- | ---- | ---- | ---- |
-| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Configuration</li></ul> | <ul><li></li></ul> | <ul><li></li></ul> |
+| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Structure</li><li>Organization</li></ul> | <ul><li></li></ul> | <ul><li></li></ul> |
