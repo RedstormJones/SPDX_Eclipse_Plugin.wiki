@@ -1,11 +1,14 @@
-The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders that can significantly influence the plugin and also some secondary stakeholders that are indirectly affected by the outcome of the plugin. 
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders that can significantly influence the plugins outcome and also some secondary stakeholders that are indirectly affected by the outcome of the plugin. 
 
 Key Stakeholders
 ---------------
 
-- Gary O’Neall ([goneall](https://github.com/goneall)), the Founder and Principal Consultant for Source Auditor, is a stakeholder because of his general interest and continued contributions to SPDX.
-- [Phil Odence](https://www.blackducksoftware.com/about/black-duck-management/phil-odence), the Vice President and General Manager of Black Duck, is a stakeholder because he chairs the Linux Foundation's SPDX working group and works for Black Duck, a popular software compliance company.
-- [Kate Stewart](https://www.linkedin.com/in/katestewartaustin) is another stakeholder for the SPDX Eclipse plugin because of her involvement throughout the lifecycle of SPDX and her role as co-chair of the Linux Foundation's SPDX working group.
+- Gary O’Neall ([goneall](https://github.com/goneall))
+ - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a key stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and software compliance.
+- [Phil Odence](https://www.blackducksoftware.com/about/black-duck-management/phil-odence)
+- Vice President and General Manager of Black Duck, Phil Odence, is a key stakeholder for the SPDX Eclipse Plugin because he chairs the Linux Foundation's SPDX working group and also has a general interest in software compliance.
+- [Kate Stewart](https://www.linkedin.com/in/katestewartaustin)
+- As co-chair of the Linux Foundation's SPDX working group, Kate Stewart is also a key stakeholder for the SPDX Eclipse Plugin because of her continued involvement throughout the lifecycle of SPDX.
 
 Secondary Stakeholders
 ---------------
