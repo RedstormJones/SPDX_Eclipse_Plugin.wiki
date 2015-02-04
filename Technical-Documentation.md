@@ -6,17 +6,6 @@ Functionality
 -------------
 - [Functionality](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/System-Functionality) 
 
-License
----------
-
-- [Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Documentation-License)
-- [Source Code](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Source-Code-License)
-
-Copyright
----------
-
-- [Copyright](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Copyright)
-
 Implementation Strategy
 -----------------------
 - [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
