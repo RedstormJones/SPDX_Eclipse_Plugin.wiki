@@ -1,1 +1,1 @@
-Hello!
+- Configure main Eclipse plugin functionality.
