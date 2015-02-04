@@ -14,7 +14,7 @@ Secondary Stakeholders
 ----------------------
 
 - [Black Duck](https://www.blackducksoftware.com/about)
- - Because of Black Ducks interest in software compliance, they may be indirectly impacted by the SPDX Eclipse Plugin.
+ - Because of Black Duck's interest in software compliance, they may be indirectly impacted by the SPDX Eclipse Plugin because they utilize many SPDX tools Gary O’Neall, developed.  Continuing, Black Duck developers may use this plugin while developing new tools and software in the future.
 - [Source Auditor](http://www.sourceauditor.com/About-us.php)
  - 
 - [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
