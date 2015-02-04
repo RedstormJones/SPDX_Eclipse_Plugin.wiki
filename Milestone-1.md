@@ -1,1 +1,1 @@
-- Configure main Eclipse plugin functionality.
+- Configure GitHub repository to contain all necessary documentation for the project.
