@@ -5,7 +5,7 @@ Communication Plan
 
 #### Project Management Methodology
 
-To make project communication easier between team members, we've implemented the Agile project management methodology using the Scrum framework for our plugin.  This methodology will allow us to develop the plugin rapidly with little documentation required.  Learn more [here](https://www.scrumalliance.org/why-scrum).
+To make project communication easier between team members, we've implemented the Agile project management methodology using the Scrum framework for our plugin.  This methodology will allow us to develop the plugin rapidly with little documentation required.  Learn more, [here](https://www.scrumalliance.org/why-scrum).
 
 #### Team Meetings & Communication
 
