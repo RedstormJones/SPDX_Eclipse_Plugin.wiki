@@ -1,11 +1,3 @@
-Charter and Description
------------------------
-- [Description](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/System-Description) 
-
-Functionality
--------------
-- [Functionality](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/System-Functionality) 
-
 Implementation Strategy
 -----------------------
 - [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
