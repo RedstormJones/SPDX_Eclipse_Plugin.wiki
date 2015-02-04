@@ -13,10 +13,11 @@ Key Stakeholders
 Secondary Stakeholders
 ----------------------
 
-- [Black Duck](https://www.blackducksoftware.com/about) 
+- [Black Duck](https://www.blackducksoftware.com/about)
 - [Source Auditor](http://www.sourceauditor.com/About-us.php)
 - [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
 
 Primary Stakeholders
 --------------------
 
+- Eclipse IDE Developers
