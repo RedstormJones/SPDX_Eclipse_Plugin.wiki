@@ -17,7 +17,7 @@ During Milestone 1 the following objectives are slated to be completed for the [
     - Add Milestone 1 ([#19](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/19))
     - Add Milestone 2 ([#20](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/20))
     - Add Milestone 3 ([#21](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/21))
-    - Add Milestone 4 ([#22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22)
+    - Add Milestone 4 ([#22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22))
  - Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))
 - Add Stakeholders ([#24](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/24))
 - Add Team Members ([#25](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/25))
