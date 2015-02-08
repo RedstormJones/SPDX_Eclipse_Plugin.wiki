@@ -30,4 +30,7 @@ Documentation
  - Update Communication Plan
  - Update Roles
 
-#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Instructions (Add)
+#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add)
+
+- Add Installation
+- Add Requirements
