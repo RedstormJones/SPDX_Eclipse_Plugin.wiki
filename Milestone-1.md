@@ -8,3 +8,6 @@ During Milestone 1 the following objectives are slated to be completed for the [
 - Add Version ([#14](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/14), [#15](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/15))
 - Add Documentation ([#7](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/7), [#10](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/10))
 - Add Contributors ([#8](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/8), [#9](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/9))
+
+####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
+
