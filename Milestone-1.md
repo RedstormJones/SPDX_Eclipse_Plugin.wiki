@@ -1,6 +1,8 @@
-During Milestone 1, the following information was added to the [README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md) file for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) repository:
+During Milestone 1 the following objectives are slated to be completed for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin):
+ 
+####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
-- System Description 
+- Add System Description ([#4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/4), [#13](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/13)
 - Milestone Definitions
  - Defines what will be accomplished in M2, M3, and M4
 - System Service Request 
