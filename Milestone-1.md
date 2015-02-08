@@ -2,7 +2,7 @@ During Milestone 1 the following objectives are slated to be completed for the [
  
 ####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
-- Add System Description ([#4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/4), [#13](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/13)
+- Add System Description ([#4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/4), [#13](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/13) )
 - Milestone Definitions
  - Defines what will be accomplished in M2, M3, and M4
 - System Service Request 
