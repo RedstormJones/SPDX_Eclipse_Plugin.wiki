@@ -6,7 +6,7 @@ To make project communication easier between team members, we've implemented an 
 
 #### Team Meetings & Communication
 
-Following the agile scrum methodology, our project team will have four different types of meetings:
+Following the agile scrum methodology, our project team will have four different types of meetings to gauge project progress:
 
 | Topic | Information | Media | Frequency |
 | ---- | ---- | ---- | ---- |
