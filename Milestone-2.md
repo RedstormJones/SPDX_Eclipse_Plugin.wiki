@@ -18,7 +18,9 @@ During Milestone 2 the following objectives are slated to be completed for the [
     - Update Milestone 4
  - Update Data Flow Diagram
  - Add Code Contribution Plan 
-- Update Stakeholders
+- Stakeholders
+ - Update Stakeholders
+- Team Members
  - Update Communication Plan
  - Update Roles
 
