@@ -1,3 +1,5 @@
-In order to develop the [SPDX Eclipse plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), developers are required to install the standard version of the Eclipse Integrated Development Environment (IDE).  This version gives developers the ability to develop Eclipse plugins without the need for additional configuration.  When an Eclipse plugin is ready to deploy, Eclipse standard allows developers to locally test their plugin.  
+To be a developer for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), it is recommended the following software is installed:
 
-In addition, Eclipse standard will also need to support the configuration of a connection to a FOSSology+SPDX instance, so we can utilize pre-existing functionality in the application.
+- Java Development Kit (JDK) (At Least Version 8)
+- Eclipse Standard Integrated Development Environment (IDE) (At Least Version 4.4)  
+
