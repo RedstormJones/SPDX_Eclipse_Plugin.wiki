@@ -1,4 +1,4 @@
-The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders that can significantly influence the plugins outcome and also some primary stakeholders that are directly impacted and secondary stakeholders that are indirectly affected by the outcome of the plugin.
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders who can significantly influence the plugins development, an arbitrary number of primary stakeholders who would be directly impacted by the plugins outcome and a short list of secondary stakeholders who may be indirectly impacted by the plugins outcome.
 
 Key Stakeholders
 ----------------
@@ -14,7 +14,7 @@ Secondary Stakeholders
 ----------------------
 
 - [Source Auditor](http://www.sourceauditor.com/About-us.php)
- - Because of Source Auditor's interest in software compliance, they are a secondary stakeholder and may be indirectly impacted by the SPDX Eclipse Plugin when utilizing many SPDX tools Gary O’Neall, developed.  Continuing, Black Duck developers may use this plugin while developing new tools and software in the future.
+ - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder and may be indirectly impacted by the SPDX Eclipse Plugin when utilizing many SPDX tools Gary O’Neall, developed.  Additionally, Black Duck developers may use this plugin while developing new tools and software in the future.
 - [Black Duck](https://www.blackducksoftware.com/about)
  - Heavily involved in software compliance and also actively contributing to SPDX, Black Duck, is a secondary stakeholder and may not be impacted by the SPDX Eclipse Plugin. 
 - [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
