@@ -3,7 +3,18 @@ During Milestone 2 the following objectives are slated to be completed for the [
 Development
 -----------
 
-- Configure main Eclipse plugin functionality.
+#####GitHub Branch Configuration
+
+- Add DEV Branch
+- Add QA Branch
+- Add PROD Branch
+
+#####Software Configuration
+
+- **Install:** Eclipse Standard - Version 4.4
+- **Install:** Java Development Kit (JDK) - Version 8
+- **Configure:** FOSSology + SPDX Local Instance
+- **Configure:** Eclipse Local DEV Instance
 
 Documentation
 -------------
