@@ -1,4 +1,4 @@
-A Communication Plan plays an integral role in keeping a project on task.  In order to promote project efficiency for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) project team, we developed the following Communication Plan.
+A communication plan plays an integral role in keeping a project on task.  In order to promote project efficiency for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) project team, we developed our own.
 
 #### Project Management Methodology
 
