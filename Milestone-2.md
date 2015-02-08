@@ -25,3 +25,4 @@ During Milestone 2 the following objectives are slated to be completed for the [
  - Update Roles
 
 ####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Add Installation Documentation
+- Add Installation Instructions
