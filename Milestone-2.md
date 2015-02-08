@@ -17,6 +17,9 @@ During Milestone 2 the following objectives are slated to be completed for the [
     - Update Milestone 3
     - Update Milestone 4
  - Update Data Flow Diagram
+ - Add Code Contribution Plan 
 - Update Stakeholders
  - Update Communication Plan
  - Update Roles
+
+####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Add Installation Documentation
