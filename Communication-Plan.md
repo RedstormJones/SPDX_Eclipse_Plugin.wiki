@@ -15,4 +15,4 @@ Following the agile scrum methodology, our project team will have four different
 | Milestone Refinement | <ul><li>Milestone Status</li><li>Milestone Grooming</li></ul> | In-Person | Bi-Weekly |
 | Retrospective | | In-Person | Monthly |
 
-Outside of team meetings, the project team may also communicate by exchanging emails for an immediate response.
+Outside of team meetings, the project team will also communicate by exchanging emails to receive an immediate response.
