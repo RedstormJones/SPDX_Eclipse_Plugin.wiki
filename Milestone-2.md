@@ -5,8 +5,7 @@ Configuration
 
 #####GitHub Branches
 
-- Add DEV Branch
-- Add QA Branch
+- Add DEV/QA Branch
 - Add PROD Branch
 
 #####Software (For Developers)
