@@ -10,8 +10,8 @@ Configuration
 
 #####Software (For Developers)
 
-- **Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))
-- **Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))
+- ~~**Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))~~
+- ~~**Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))~~
 - **Configure:** FOSSology + SPDX Local Instance
 - **Configure:** Eclipse Local DEV Instance
 
