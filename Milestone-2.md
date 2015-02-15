@@ -26,11 +26,12 @@ Documentation
 - Update System Description
 - Update Licensing
 - Update Copyright
+- Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 
 - Implementation Strategy
- - Update Development Environment
+ - Update Development Environment ([#39](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/39))
  - Update Development Schedule
     - Update Milestone 2
     - Update Milestone 3
@@ -40,6 +41,7 @@ Documentation
 - Stakeholders
  - Update Stakeholders
 - Team Members
+ - Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))
  - Update Communication Plan
  - Update Roles
 
