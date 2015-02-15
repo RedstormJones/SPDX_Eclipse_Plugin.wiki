@@ -5,8 +5,7 @@ Configuration
 
 #####GitHub Branches
 
-- Add DEV/QA Branch
-- Add PROD Branch
+- Add DEV/QA Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))
 
 #####Software (For Developers)
 
@@ -38,6 +37,9 @@ Documentation
     - Update Milestone 4
  - Update Data Flow Diagram
  - Add Code Contribution Plan 
+ - Add Merging Procedures ([#35](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/35))
+ - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
+ - Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))
 - Stakeholders
  - Update Stakeholders
 - Team Members
