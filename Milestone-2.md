@@ -22,7 +22,7 @@ Documentation
 
 #####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
-- Update System Description
+- Update System Description ([#42](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/42))
 - Update Licensing
 - Update Copyright
 - Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
