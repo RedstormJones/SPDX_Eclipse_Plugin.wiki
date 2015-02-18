@@ -49,5 +49,7 @@ Documentation
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add) ([#41](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/41))
 
-- Add Installation
-- Add Requirements
+- Add Prerequisites Heading ([#45](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/45))
+ - Add FOSSology Section ([#46](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/46))
+ - Add SPDX Section ([#47](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/47))
+- Add Requirements Heading
