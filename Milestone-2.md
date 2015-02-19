@@ -57,4 +57,3 @@ Documentation
  - Add FOSSology Section ([#46](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/46))
  - Add SPDX Section ([#47](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/47))
  - Add SPDX Eclipse Plugin Section ([#48](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/48))
-- Add Requirements Heading
