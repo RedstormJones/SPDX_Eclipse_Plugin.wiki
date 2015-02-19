@@ -27,6 +27,10 @@ Documentation
 - Update Copyright
 - Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
 
+#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
+
+- Add Table of Contents ([#49](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/49))
+
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 
 - Implementation Strategy
