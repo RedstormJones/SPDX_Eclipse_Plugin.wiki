@@ -2,7 +2,7 @@
 
 [Home](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
 
-[Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation) > 
+[Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 * Implementation Strategy
  * [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
  * [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Schedule)
