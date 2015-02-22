@@ -1,1 +1,3 @@
-Hello!
+Hello!  Thank you for your interest in the SPDX Eclipse Plugin project. In order for you to make intellectual property contributions now or in the future to the SPDX Eclipse Plugin, you must agree to and sign the Contributor License Agreement ("CLA") that is linked below and send it to. If you have any questions about this agreement, licensing, or anything related to intellectual property for the SPDX Eclipse Plugin project, please send an email to rbeasley@unomaha.edu.
+
+[CLA Aggrement](http://www.oracle.com/technetwork/oca-405177.pdf)
