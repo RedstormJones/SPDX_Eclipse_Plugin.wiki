@@ -2,15 +2,15 @@
 
 [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 * Implementation Strategy
- * Development Environment
- * Development Schedule
- * Data Flow Diagram
+ * [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
+ * [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Schedule)
+ * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data%20Flow%20Diagram)
 * Stakeholders
- * Stakeholders
+ * [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
 * Team Members
- * Communication Plan
- * Change Log
- * Roles
+ * [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Communication-Plan)
+ * [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
+ * [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
 
 [Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
 
