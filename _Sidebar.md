@@ -7,6 +7,7 @@
  * [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
  * [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Schedule)
  * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data%20Flow%20Diagram)
+ * [How To Contribute](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/How-To-Contribute)
 * Stakeholders
  * [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
 * Team Members
