@@ -22,25 +22,25 @@ Documentation
 
 #####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
-- Update System Description ([#42](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/42))
+- ~~Update System Description ([#42](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/42))~~
 - Update Licensing
 - Update Copyright
 - Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
 
-- Add Table of Contents Sidebar ([#49](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/49))
+- ~~Add Table of Contents Sidebar ([#49](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/49))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 
 - Implementation Strategy
- - Update Development Environment ([#39](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/39))
+ - ~~Update Development Environment ([#39](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/39))~~
  - Update Development Schedule
     - Update Milestone 2
     - Update Milestone 3
     - Update Milestone 4
  - Update Data Flow Diagram
- - Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))
+ - ~~Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))~~
  - Add Merging Procedures ([#35](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/35))
  - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
  - Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))
@@ -48,10 +48,10 @@ Documentation
  - Update Stakeholders
 - Team Members
  - Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))
- - Update Communication Plan ([#44](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/44))
+ - ~~Update Communication Plan ([#44](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/44))~~
  - Update Roles ([#43](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/43))
 
-#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add) ([#41](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/41))
+#####~~[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add) ([#41](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/41))~~
 
 - Add Prerequisites Heading ([#45](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/45))
  - Add FOSSology Section ([#46](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/46))
