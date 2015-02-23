@@ -48,3 +48,42 @@ In the Unicode escape case, and occasionally even when actual Unicode characters
 Examples:  
 `String unitAbbrev = "μs";`  
 `return "\ufeff" + content; // byte order mark`   
+
+# 2.0 Structure
+
+A source file consists of, respectively:
+
+* 2.1 License or copyright information, if present
+* 2.2 Package statement
+* 2.3 Import statements
+* 2.4 Exactly one top-level class
+* 2.5 Exactly one blank line separating each section that is present.
+
+## 2.1 License or copyright information
+
+If license or copyright information belongs in a file, it belongs before all.
+
+## 2.2 Package statement 
+
+The package statement is not line-wrapped. The column limit does not apply to package statements.
+
+## 2.3 Import statements 
+
+### 2.3.1 No wildcard imports 
+
+Wildcard imports, static or otherwise, are not used.
+
+### 2.3.2 No line-wrapping 
+
+Import statements are not line-wrapped. The column limit does not apply to import statements.
+
+### 2.3.3 Ordering and spacing 
+
+Import statements are divided into the following groups, in this order, with each group separated by a single blank line:
+
+* All static imports in a single group
+* com.google imports (only if this source file is in the com.google package space)
+* Third-party imports, one group per top-level package, in ASCII sort order
+* for example: android, com, junit, org, sun
+* java imports
+* javax imports
