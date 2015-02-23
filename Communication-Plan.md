@@ -12,7 +12,7 @@ Following the agile scrum methodology, our project team will have four different
 | ---- | ---- | ---- | ---- | ---- |
 | Status | <ul><li>Weekly Status</li><li>Issues and Challenges</li></ul> | In-Person | 2x / Week | Mon / Wed, 4:15 pm - 4:30 pm |
 | Backlog Refinement | <ul><li>Backlog Grooming</li></ul> | In-Person | Weekly | Mon, 4:30 pm - 4:45 pm |
-| Milestone Refinement | <ul><li>Milestone Status</li><li>Milestone Grooming</li></ul> | In-Person | Bi-Weekly | First and Third Mon of Month, 4:45 pm - 5:30 pm |
-| Retrospective | | In-Person | Monthly | First Mon of Month, 4:45 pm - 5:30 pm | 
+| Milestone Refinement | <ul><li>Milestone Status</li><li>Milestone Grooming</li></ul> | In-Person | Bi-Weekly | 1st and 3rd Mon of Month, 4:45 pm - 5:30 pm |
+| Retrospective | | In-Person | Monthly | 1st Mon of Month, 4:45 pm - 5:30 pm | 
 
 Outside of team meetings, the project team will also communicate by exchanging emails to prompt an immediate response.
