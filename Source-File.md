@@ -87,3 +87,18 @@ Import statements are divided into the following groups, in this order, with eac
 * for example: android, com, junit, org, sun
 * java imports
 * javax imports
+
+## 2.4 Class declaration 
+
+### 2.4.1 Exactly one top-level class declaration 
+
+Each top-level class resides in a source file of its own.
+
+### 2.4.2 Class member ordering 
+
+The ordering of the members of a class can have a great effect on learnability, but there is no single correct recipe for how to do it.
+Each class should order its members in some logical order, which its maintainer could explain if asked. The logical order can be referred as the language processing order.
+
+### 2.4.3 Overloads: never split 
+
+When a class has multiple constructors, or multiple methods with the same name, these appear sequentially, with no intervening members.
