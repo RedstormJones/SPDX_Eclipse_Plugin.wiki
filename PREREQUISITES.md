@@ -6,7 +6,7 @@
 * Perl Text::Template
   - perl -MCPAN -e shell
   - cpan> **install Text::Template**
-  - cpan> q            (or 'quit' to exit the CPAN shell)
+  - cpan> **q** ......... (or 'quit' to exit the CPAN shell)
 
 * Apache Web Server
   - apt-get install apache2
