@@ -1,6 +1,7 @@
 #####To ease the installation process please ensure that the following applications/services are already installed and configured properly:
 _ _ _
-* A Text Editor (using other text editors besides vim should not disrupt the install process)
+###### A Text Editor
+* Using other text editors besides vim should not disrupt the install process. You may need to use the text editor to modify .conf (configuration) files during the installation and configuration of the services. 
   - sudo apt-get install vim
 
 * Perl Text::Template
