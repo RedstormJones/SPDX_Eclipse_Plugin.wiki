@@ -1,4 +1,4 @@
-####To ease the installation process please ensure that the following applications/services are already installed and configured properly:
+####To ease the installation process please ensure that the following applications/services are already installed and configured properly by executing the specified commands:
 _ _ _
 ###### A Text Editor
 Using other text editors besides vim should not disrupt the install process. You may need to use the text editor to modify .conf (configuration) files during the installation and configuration of the services. 
