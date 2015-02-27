@@ -1,7 +1,8 @@
-##### To ease the installation process please ensure that the following applications/services are already installed and configured properly on your machine:
+#### To ease the installation process please ensure that the following applications/services are already installed and configured properly on your machine:
 
-* Vim Text Editor                    --->(or any other text editor of your liking)
-  - apt-get install vim
+* Text Editor
+  - apt-get install vim    **OR**
+  - apt-get install emacs
 
 * Perl Text::Template
   - perl -MCPAN -e 'install HTML::Template'  
