@@ -1,4 +1,4 @@
-##### To ease the installation process for the FOSSology+SPDX Eclipse Plugin please ensure that the following applications/services have already been installed on your machine.  If necessary, execute the specified commands to install the following tools:
+##### To ease the installation process for the FOSSology+SPDX Eclipse Plugin please ensure that the following applications/services have already been installed on your machine.  If necessary, execute the specified commands to install the required programs:
 _ _ _
 ##### A Text Editor
 Using other text editors besides vim should not disrupt the install process. You may need to use the text editor to modify .conf (configuration) files during the installation and configuration of the services. 
