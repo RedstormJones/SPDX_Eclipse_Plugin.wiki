@@ -1,5 +1,5 @@
 #### To ease the installation process please ensure that the following applications/services are already installed and configured properly on your machine:
-
+_ _ _
 * Text Editor (using other text editors besides vim should not disrupt installation)
   - apt-get install vim
 
