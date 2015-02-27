@@ -1,15 +1,15 @@
-#### To ease the installation process please ensure that the following applications/services are already installed and configured properly on your machine:
+#####To ease the installation process please ensure that the following applications/services are already installed and configured properly on your machine:
 _ _ _
 * Text Editor (using other text editors besides vim should not disrupt installation)
-  - apt-get install vim
+  - sudo apt-get install vim
 
 * Perl Text::Template
-  - perl -MCPAN -e shell
+  - sudo perl -MCPAN -e shell
   - cpan> **install Text::Template**
   - To exit the CPAN shell type **'q'** or **'quit'** and press enter
 
 * Apache Web Server
-  - apt-get install apache2
+  - sudo apt-get install apache2
 
 * Postgresql Database
-  - apt-get install postgresql
+  - sudo apt-get install postgresql
