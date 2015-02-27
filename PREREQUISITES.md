@@ -4,7 +4,8 @@
   - apt-get install vim
 
 * Perl Text::Template
-  - perl -MCPAN -e 'install HTML::Template'  --->(if this fails to work, please try to next set of commands)
+  - perl -MCPAN -e 'install HTML::Template'  
+    --->(if this fails to work, please try to next set of commands)
 
   - perl -MCPAN -e shell
   - cpan> **install Text::Template**
