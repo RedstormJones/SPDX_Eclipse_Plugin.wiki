@@ -11,6 +11,7 @@ FOSSology+SPDX uses perl's text template capabilities to consistently format doc
     - To exit the CPAN shell type **'q'** or **'quit'** and press enter
 
 #### Apache Web Server
+To utilize FOSSology through it's web UI you will need to have a web server application installed and listening on localhost port 80. Apache is an open source web server application widely used today.
   - **sudo apt-get install apache2**
 
 #### Postgresql Database
