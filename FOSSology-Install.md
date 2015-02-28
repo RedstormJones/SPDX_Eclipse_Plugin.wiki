@@ -12,7 +12,7 @@ The FOSSology download may come with a prewritten script for accomplishing the s
 * To ensure you can execute the script, travel to the directory containing the script and run the following command:
   - **sudo chmod 755 fo-installdeps.php**
 
-* Then run the script with the following command:
+* Then run the script:
   - **./fo-installdeps**
 
 _ _ _
