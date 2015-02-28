@@ -7,3 +7,4 @@ _ _ _
 If you don't have git installed run the following command first, then attempt to download the files using the git command above:
     - **sudo git clone https://github.com/spdx-tools/fossology-spdx.git**
 _ _ _
+_ _ _
