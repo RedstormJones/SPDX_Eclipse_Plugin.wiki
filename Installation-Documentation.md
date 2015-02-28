@@ -2,5 +2,7 @@
 _ _ _
 
 * [Prerequisites Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/INSTALLATION-PREREQUISITES)
-* FOSSology+SPDX Installation
-* Eclipse IDE Version 4.4 Installation
+* [FOSSology+SPDX Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology-Installation)
+* [Eclipse IDE Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Eclipse-IDE-Installation)
+
+_ _ _
