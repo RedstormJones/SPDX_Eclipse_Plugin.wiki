@@ -1,7 +1,7 @@
 ##### To assist with the installation process for the [FOSSology+SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), ensure that the following applications/services have already been installed on your machine by executing (if necessary) the specified commands:
 _ _ _
 ##### A Text Editor
-Using other text editors besides vim should not affect the install process. A text editor may be needed to modify .conf (configuration) files during the FOSSology+SPDX Eclipse Plugin configuration. 
+A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
   - sudo apt-get install vim
 
 ##### Perl Text::Template
