@@ -1,6 +1,6 @@
 _ _ _
 
-#### To install an instance of FOSSology on your machine, click on the Linux/Unix distribution version corresponding to your system at the [FOSSology installation page](http://www.fossology.org/projects/fossology/wiki/Install_2_6) and follow the directions listed.
+#### To install a locaL instance of FOSSology, locate and click on the Install/Upgrade link corresponding to the operating system running on your machine at the [FOSSology 2.6 installation webpage](http://www.fossology.org/projects/fossology/wiki/Install_2_6) and follow the directions listed.
 
 _ _ _
 
