@@ -4,6 +4,6 @@ To install a local instance of FOSSology, locate and click on the 'Install/Upgra
 
 _ _ _
 
-###### For additional information on FOSSology installation and configuration visit the [FOSSology Wiki](http://www.fossology.org/projects/fossology/wiki/).
+* For additional information on FOSSology installation and configuration visit the [FOSSology Wiki](http://www.fossology.org/projects/fossology/wiki/).
 
 _ _ _
