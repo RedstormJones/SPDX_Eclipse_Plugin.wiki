@@ -3,6 +3,7 @@ Listed below are the current project team members and their respective roles and
 - Tyler Filkins ([TCF-30](https://github.com/TCF-30))
  - Systems Architect
  - Developer
+ - Database Administrator
 - Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
  - Project Manager
  - Developer
