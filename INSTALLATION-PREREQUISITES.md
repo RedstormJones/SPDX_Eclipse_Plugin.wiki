@@ -2,9 +2,9 @@
 _ _ _
 #### A Text Editor
 A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
-  - **sudo apt-get install vim**
+  **- sudo apt-get install vim**
 
-##### Perl Text::Template
+#### Perl Text::Template
 FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output.
   - sudo perl -MCPAN -e shell
   - cpan> **install Text::Template**
