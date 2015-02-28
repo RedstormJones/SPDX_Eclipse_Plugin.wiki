@@ -1,4 +1,4 @@
-**Installing a local FOSSology+SPDX instance for the Eclipse plugin to use is a two part process. Use the following links for installation instructions and help documents:**
+**Installing a local FOSSology+SPDX instance for the Eclipse plugin to use is a two part process. Use the following links for installation instructions:**
 _ _ _
 
 1. [FOSSology Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology-Install)
