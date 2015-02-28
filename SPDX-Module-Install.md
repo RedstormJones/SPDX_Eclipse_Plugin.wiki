@@ -5,6 +5,6 @@ To install the SPDX module on a vanilla FOSSology instance, download the source 
 _ _ _
 * **Note:** 
 If you don't have git installed run the following command first, then attempt to download the files using the git command above:
-    - **sudo git clone https://github.com/spdx-tools/fossology-spdx.git**
+    - **sudo apt-get install git**
 
 _ _ _
