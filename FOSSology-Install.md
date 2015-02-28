@@ -11,4 +11,4 @@ The FOSSology download may come with a prewritten script for accomplishing the s
 * To ensure you can execute the script, travel to the directory containing the script and run the following command:
   - **chmod 755 <fo_install-dependencies>.php**
 * Then run the script with the following command:
-  - **./<fo_install-dependecies>
+  - **.//<fo_install-dependecies>
