@@ -11,9 +11,9 @@ FOSSology+SPDX uses perl's text template capabilities to consistently format doc
     - To exit the CPAN shell type **'q'** or **'quit'** and press enter
 
 #### Apache Web Server
-To utilize FOSSology through it's web UI you will need to have a web server application installed and listening on localhost, port 80. [Apache](http://httpd.apache.org/download.cgi) is an open source web server application that can be downloaded and installed for free, and is recommended for supporting the FOSSology web UI.
+To utilize FOSSology through it's web UI you will need to have a web server application installed and listening on localhost, port 80. See the [Apache download webpage](http://httpd.apache.org/download.cgi) for more installation information.
   - **sudo apt-get install apache2**
 
 #### Postgresql Database
-The FOSSology+SPDX Eclipse Plugin (and FOSSology in general) utilizes a relational database for accessing, storing and updating scanned licensing information. [Postgresql](https://wiki.postgresql.org/wiki/Detailed_installation_guides) is an open source relational database application that can be downloaded and installed for free.
+The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for more installation information.
   - **sudo apt-get install postgresql**
