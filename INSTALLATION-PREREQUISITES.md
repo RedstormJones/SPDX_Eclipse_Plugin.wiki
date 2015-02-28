@@ -8,7 +8,7 @@ A text editor will be needed to modify configuration files during the installati
 FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output.
   - **sudo perl -MCPAN -e shell**
   - **cpan> install Text::Template**
-- To exit the CPAN shell type **'q'** or **'quit'** and press enter
+    - To exit the CPAN shell type **'q'** or **'quit'** and press enter
 
 #### Apache Web Server
   - **sudo apt-get install apache2**
