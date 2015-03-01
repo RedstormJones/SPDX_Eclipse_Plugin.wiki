@@ -16,4 +16,4 @@ Listed below are the current contributors to the SPDX Eclipse Plugin and their r
 
 | Software Quality Analyst | Application Developer |
 | ---- | ---- |
-| <ul><li>Analysis</li><li>Verification</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Source Code</ul> |
+| <ul><li>Ensure Validated Deliverables Meet Designed Specifications</li><li>Execute Automated Testing</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Source Code</ul> |
