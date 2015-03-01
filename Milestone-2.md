@@ -1,13 +1,13 @@
 During Milestone 2 the following objectives are slated to be completed for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin).  If an objective has been ~~crossed out~~, this means it has successfully been completed.
 
 Configuration
------------------
+-------------
 
 #####GitHub Branches
 
 - ~~Add DEV Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))~~
 
-#####Development Machine ([Configure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))
+#####Development Machine (**Configure**) ([#52](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))
 
 - ~~**Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))~~
 - ~~**Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))~~
