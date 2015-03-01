@@ -5,6 +5,7 @@ Implementation Strategy
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [How To Contribute](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/How-To-Contribute)
 - [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
+- [Merging Procedures](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Merging-Procedues)
 
 Stakeholders
 -------------
