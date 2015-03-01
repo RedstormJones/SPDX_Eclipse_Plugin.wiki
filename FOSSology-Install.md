@@ -15,5 +15,3 @@ The FOSSology download may come with a prewritten script for accomplishing the s
 
 * Then run the script:
   - **./fo-installdeps**
-
-_ _ _
