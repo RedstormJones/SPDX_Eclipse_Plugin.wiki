@@ -11,7 +11,7 @@ Configuration
 
 - ~~**Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))~~
 - ~~**Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))~~
-- --**Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))--
+- ~~**Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))~~
 - **Configure:** SPDX Eclipse Plugin Local Instance
 
 Development
@@ -53,7 +53,7 @@ Documentation
 
 #####~~[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add) ([#41](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/41))~~
 
-- --Add Prerequisites Heading ([#45](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/45))--
- - --Add FOSSology Section ([#46](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/46))--
- - --Add SPDX Section ([#47](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/47))--
+- ~~Add Prerequisites Heading ([#45](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/45))~~
+ - ~~Add FOSSology Section ([#46](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/46))~~
+ - ~~Add SPDX Section ([#47](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/47))~~
  - Add SPDX Eclipse Plugin Section ([#48](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/48))
