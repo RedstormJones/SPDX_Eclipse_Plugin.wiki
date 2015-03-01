@@ -12,7 +12,7 @@ Listed below are the current contributors to the SPDX Eclipse Plugin and their r
 | ---- | ---- | ---- |
 | <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Design</li></ul> | |
 
-- Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
+####Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
 
 | Software Quality Analyst | Application Developer |
 | ---- | ---- |
