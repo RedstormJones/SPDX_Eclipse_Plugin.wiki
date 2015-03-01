@@ -2,10 +2,11 @@
 
 _ _ _
 
- 1. Use the following command to copy the files onto your machine locally:
+ 1. Use the following command to copy the source files onto your machine locally:
 
     - **sudo git clone https://github.com/spdx-tools/fossology-spdx.git**
 
- 2. Travel to the **fossology-spdx/** directory created from running the git command and follow the installation instructions specified under Section 1 of the [FOSSology+SPDX INSTALL](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL) file.
+ 2. Travel to the **fossology-spdx/** directory created from running the git command 
+    - follow the installation instructions specified under Section 1 of the [FOSSology+SPDX INSTALL](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL) file.
 
 _ _ _
