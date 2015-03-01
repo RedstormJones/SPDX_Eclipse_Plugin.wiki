@@ -49,7 +49,7 @@ Documentation
 - Team Members
  - Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))
  - ~~Update Communication Plan ([#44](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/44))~~
- - Update Roles ([#43](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/43))
+ - ~~Update Roles ([#43](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/43))~~
 
 #####~~[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > Installation Documentation (Add) ([#41](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/41))~~
 
