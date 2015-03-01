@@ -4,7 +4,7 @@ Listed below are the current contributors to the SPDX Eclipse Plugin and their r
 
 | Systems Architect | Database Administrator | Application Developer |
 | ---- | ---- | ---- |
-| Responsibilities: <ul><li>System Requirements</li><li>Source Code Hierarchy</li><li>System Backups</li><li>System Nightly Builds</li></ul> | | <ul><li>Implementation</li></ul> |
+| <ul><li>System Requirements</li><li>Source Code Hierarchy</li><li>System Backups</li><li>System Nightly Builds</li></ul> | <ul><li>Database Point of Contact</li><li>Optimize Database Performance</li><li>Modify Database Structure (As Needed)</li></ul> | <ul><li>Implementation</li></ul> |
 
 ####Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
 
