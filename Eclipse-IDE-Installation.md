@@ -4,6 +4,8 @@ _ _ _
 
   - **sudo apt-get install eclipse-platform**
 
+_ _ _
+
 <br>
 For more information on the Eclipse IDE visit the [Eclipse Help documentation](http://help.eclipse.org/luna/index.jsp) web page.
 
