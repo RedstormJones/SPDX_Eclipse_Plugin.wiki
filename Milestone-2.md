@@ -34,6 +34,7 @@ Documentation
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
 
 - ~~Add Table of Contents Sidebar ([#49](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/49))~~
+- ~~Add Footer ([#51](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/51))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 
