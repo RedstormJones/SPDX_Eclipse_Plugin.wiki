@@ -2,19 +2,19 @@ Listed below are the current project team members and their respective roles and
 
 - Tyler Filkins ([TCF-30](https://github.com/TCF-30))
  - Systems Architect
- - Developer
+ - Application Developer
  - Database Administrator
 - Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
  - Project Manager
- - Developer
+ - Application Developer
  - User Experience Designer
 - Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
  - Software Quality Analyst
- - Developer
+ - Application Developer
 
 #### Role Responsibilities
 
-| Project Manager | Systems Architect | Developer
+| Project Manager | Systems Architect | Application Developer
 | ---- | ---- | ---- |
 | <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Structure</li><li>Organization</li></ul> | <ul><li>Implementation</li></ul> |
 
