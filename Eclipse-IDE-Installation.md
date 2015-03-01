@@ -2,8 +2,7 @@ Use the following command to install a local instance of [Eclipse](https://eclip
 
   - **sudo apt-get install eclipse-platform**
 
-_ _ _
-
+<br>
 <br>
 For more information on the Eclipse IDE visit the [Eclipse Help documentation](http://help.eclipse.org/luna/index.jsp) web page.
 
