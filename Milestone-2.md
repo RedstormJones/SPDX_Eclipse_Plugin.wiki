@@ -7,7 +7,7 @@ Configuration
 
 - ~~Add DEV Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))~~
 
-#####Software (For Developers)
+#####Development Machine ([Configure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))
 
 - ~~**Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))~~
 - ~~**Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))~~
