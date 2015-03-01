@@ -4,16 +4,16 @@ Listed below are the current contributors to the SPDX Eclipse Plugin and their r
 
 | Systems Architect | Database Administrator | Application Developer |
 | ---- | ---- | ---- |
-| <ul><li>Maintain System Requirements</li><li>Establish Source Code Hierarchy</li><li>Manage System Backups</li><li>Manage System Nightly Builds</li></ul> | <ul><li>Database Point of Contact</li><li>Optimize Database Performance</li><li>Modify Database Structure (As Needed)</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li></ul> |
+| <ul><li>Maintain System Requirements</li><li>Establish Source Code Hierarchy</li><li>Manage System Backups</li><li>Manage System Nightly Builds</li></ul> | <ul><li>Database Point of Contact</li><li>Optimize Database Performance</li><li>Modify Database Structure (As Needed)</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Developed Source Code</ul> |
 
 ####Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
 
 | Project Manager | User Experience Designer | Application Developer |
 | ---- | ---- | ---- |
-| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Design</li></ul> | |
+| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Design</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Developed Source Code</ul> |
 
 ####Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
 
 | Software Quality Analyst | Application Developer |
 | ---- | ---- |
-| <ul><li>Analysis</li><li>Verification</li></ul> | |
+| <ul><li>Analysis</li><li>Verification</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Developed Source Code</ul> |
