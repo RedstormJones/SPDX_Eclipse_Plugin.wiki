@@ -44,7 +44,7 @@ Documentation
     - Update Milestone 2
     - Update Milestone 3
     - Update Milestone 4
- - Update Data Flow Diagram
+ - Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))
  - ~~Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))~~
  - Add Merging Procedures ([#35](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/35))
  - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
