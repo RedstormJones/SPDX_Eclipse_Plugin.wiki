@@ -9,7 +9,7 @@
  * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data%20Flow%20Diagram)
  * [How To Contribute](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/How-To-Contribute)
  * [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
- * [Merging Procedures](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Merging-Procedues)
+ * [Merging Procedures](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Merging-Procedures)
 * Stakeholders
  * [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
 * Team Members
