@@ -8,6 +8,6 @@ _ _ _
 
  2. Travel to the **fossology-spdx/** directory created from running the git command 
 
-  - Follow the installation instructions specified under Section 1 of the [FOSSology+SPDX install guide](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL).
+  - Follow the installation instructions specified under Section 1 and Section 2 of the [FOSSology+SPDX install guide](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL).
 
 _ _ _
