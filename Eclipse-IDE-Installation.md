@@ -1,4 +1,3 @@
-_ _ _
 
  * Use the following command to install a local instance of an [Eclipse IDE](https://eclipse.org/downloads/packages/release/Luna/SR2):
 
