@@ -1,4 +1,4 @@
-##### To install and configure the SPDX module on a vanilla FOSSology instance you will need to download the source files from the [FOSSology+SPDX repository](https://github.com/spdx-tools/fossology-spdx). 
+##### To install and configure the SPDX module on a vanilla FOSSology instance you will need to download the source files from the [FOSSology+SPDX repository](https://github.com/spdx-tools/fossology-spdx) 
 
 _ _ _
 
@@ -8,6 +8,6 @@ _ _ _
 
  2. Travel to the **fossology-spdx/** directory created from running the git command 
 
-  - Follow the installation instructions specified under Section 1 and Section 2 of the [FOSSology+SPDX install guide](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL).
+  - Follow the installation instructions specified under Section 1 and Section 2 of the [FOSSology+SPDX install guide](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL)
 
 _ _ _
