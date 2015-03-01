@@ -27,8 +27,8 @@ Documentation
 #####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
 - ~~Update System Description ([#42](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/42))~~
-- Update Licensing
-- Update Copyright
+- ~~Update Licensing **(No Changes Needed)**~~
+- ~~Update Copyright **(No Changes Needed)**~~
 - Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
@@ -49,7 +49,7 @@ Documentation
  - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
  - Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))
 - Stakeholders
- - Update Stakeholders
+ - ~~Update Stakeholders **(No Changes Needed)**~~
 - Team Members
  - Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))
  - ~~Update Communication Plan ([#44](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/44))~~
