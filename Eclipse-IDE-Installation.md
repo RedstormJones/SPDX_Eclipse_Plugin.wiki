@@ -1,7 +1,6 @@
 Use the following command to install a local instance of [Eclipse](https://eclipse.org/downloads/packages/release/Luna/SR2):
 
   - **sudo apt-get install eclipse-platform**
-
 <br>
 _ _ _
 
