@@ -7,6 +7,7 @@ _ _ _
   - **sudo git clone https://github.com/spdx-tools/fossology-spdx.git**
 
  2. Travel to the **fossology-spdx/** directory created from running the git command 
-  - Follow the installation instructions specified under Section 1 of the [FOSSology+SPDX INSTALL](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL) file.
+
+  - Follow the installation instructions specified under Section 1 of the [FOSSology+SPDX INSTALL file](https://github.com/spdx-tools/fossology-spdx/blob/master/INSTALL).
 
 _ _ _
