@@ -6,6 +6,7 @@ To install a local instance of FOSSology, locate and click on the 'Install/Upgra
 
 _ _ _
 
+<br>
 ##### Note:
 The FOSSology download may come with a prewritten script for accomplishing the system tuning tasks detailed on the [System Configuration and Tuning](http://www.fossology.org/projects/fossology/wiki/SysConfig) webpage. It will likely be located in the fossology/utils/ directory and named something similar to "fo-installdeps.php"
 
