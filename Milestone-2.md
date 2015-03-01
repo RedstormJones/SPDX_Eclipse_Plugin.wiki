@@ -41,9 +41,9 @@ Documentation
 - Implementation Strategy
  - ~~Update Development Environment ([#39](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/39))~~
  - Update Development Schedule
-    - Update Milestone 2
-    - Update Milestone 3
-    - Update Milestone 4
+    - Update Milestone 2 ([#20](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/20))
+    - Update Milestone 3 ([#21](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/21))
+    - Update Milestone 4 ([22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22))
  - Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))
  - ~~Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))~~
  - Add Merging Procedures ([#35](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/35))
