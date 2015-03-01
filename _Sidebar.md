@@ -26,6 +26,3 @@ _ _ _
     - [FOSSology Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology-Install)
     - [SPDX Module Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/SPDX-Module-Install)
   * [Eclipse IDE Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Eclipse-IDE-Installation)
-
-_ _ _
-
