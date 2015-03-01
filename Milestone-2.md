@@ -5,7 +5,7 @@ Configuration
 
 #####GitHub Branches
 
-- ~~Add DEV/QA Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))~~
+- ~~Add DEV Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))~~
 
 #####Software (For Developers)
 
