@@ -10,7 +10,7 @@ Listed below are the current contributors to the SPDX Eclipse Plugin and their r
 
 | Project Manager | User Experience Designer | Application Developer |
 | ---- | ---- | ---- |
-| <ul><li>Planning</li><li>Organization</li><li>Control</li></ul> | <ul><li>Design</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Source Code</ul> |
+| <ul><li>Manage Issues and Backlog</li><li>Maintain Development Schedule</li><li>Maintain Project Documentation</li><li>Organize Team Meetings</li></ul> | <ul><li>Design</li></ul> | <ul><li>Develop Source Code</li><li>Maintain Existing Source Code</li><li>Unit Test Developed Source Code</li><li></li>Maintain Documentation for Source Code</ul> |
 
 ####Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
 
