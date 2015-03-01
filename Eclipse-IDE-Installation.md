@@ -2,7 +2,7 @@
 
   * **sudo apt-get install eclipse-platform**
 
-_ _ _
+<br>
 
 For more information on the Eclipse Integrated Development Environment visit the [Eclipse Help documentation](http://help.eclipse.org/luna/index.jsp) web page.
 
