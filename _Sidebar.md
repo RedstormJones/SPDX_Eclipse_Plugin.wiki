@@ -16,7 +16,7 @@
  * [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
  * [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
 
-*_ _ _
+**_ _ _
 
 [Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
 * Recommended Installs
