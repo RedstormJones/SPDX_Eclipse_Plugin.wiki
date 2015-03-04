@@ -1,6 +1,6 @@
-## Use Case Format
+#### Use Case Format<br>
 
-##### TITLE: [USE CASE TITLE]<br>
+##### TITLE: [USE CASE TITLE]
   1. **NAME:** [some variation of the title]<br>
   2. **DESCRIPTION:** [brief description of situation, use to provide necessary background]<br>
   3. **PRIMARY ACTOR(S):** [who's goal is being met, has primary interest in outcome]<br>
