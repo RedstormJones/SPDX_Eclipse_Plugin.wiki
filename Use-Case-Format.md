@@ -1,4 +1,3 @@
-#### Use Case Format
 
 ##### TITLE: [USE CASE TITLE]
   1. **NAME:** [some variation of the title]<br>
