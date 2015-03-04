@@ -19,4 +19,4 @@ Implementation Strategy
 
 Use Cases
 ---
- - FOSSology+SPDX
+ - SPDX Eclipse Plugin Use Cases
