@@ -12,5 +12,5 @@
         1. step 1  <br>
         2. step 2  <br>
         3. step 3  <br>
-        ...
+        ...<br>
 ---
