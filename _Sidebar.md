@@ -19,6 +19,7 @@
 * Use Cases
  * [Use Case Format](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Case-Format)
  * [Use Cases List](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Cases-List)
+
 _ _ _
 
 [Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
