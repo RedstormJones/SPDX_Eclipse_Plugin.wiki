@@ -1,4 +1,4 @@
-Listed below are the current contributors to the SPDX Eclipse Plugin and their respective roles and responsibilities for the project:
+Listed below are the current administrators for the SPDX Eclipse Plugin and their respective roles and responsibilities for the project:
 
 ####Tyler Filkins ([TCF-30](https://github.com/TCF-30))
 
