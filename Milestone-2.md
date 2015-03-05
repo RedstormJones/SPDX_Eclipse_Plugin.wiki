@@ -23,7 +23,7 @@ Documentation
 - ~~Update System Description ([#42](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/42))~~
 - ~~Update Licensing **(No Changes Needed)**~~
 - ~~Update Copyright **(No Changes Needed)**~~
-- Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))
+- ~~Update Version ([#34](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/34))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
 
