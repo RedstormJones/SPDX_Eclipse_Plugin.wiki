@@ -44,13 +44,13 @@
   1. **NAME:** Update SPDX File for Eclipse Project<br>
   2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to update an existing SPDX file for the licensing & copyright information in the project source code<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
-  4. **PRE-CONDITIONS:** [required conditions for the use case to occur]<br>
+  4. **PRE-CONDITIONS:**<br>
     - User must have FOSSology+SPDX installed and running locally
     - There must be an existing SPDX document within the project repository to update
   5. **POST-CONDITIONS**<br>
  - **END ON SUCCESS:** The project contains an updated SPDX document accurately reflecting the changes made in the source code<br>
  - **END ON FAILURE:** No SPDX document is found in the project or the original SPDX document has not been modified to reflect the licensing & copyright information change(s)<br>
-  6. **MAIN SUCCESS SCENARIO** [the most straight-forward scenario where the primary actor(s) accomplishes their goal]<br>
+  6. **MAIN SUCCESS SCENARIO**<br>
  - **FLOW OF EVENTS:**<br>
         1. User executes the SPDX Eclipse plugin and the plugin's UI is displayed  <br>
         2. User specifies the path to the Eclipse project to be scanned in the SPDX plugin target input field and clicks 'Start' <br>
