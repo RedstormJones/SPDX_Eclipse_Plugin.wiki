@@ -7,16 +7,10 @@ Configuration
 
 - ~~Add DEV Branch ([#36](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/36))~~
 
-#####Development Machine 
-
-- **Setup:** Development Machine ([#52](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))
-
 #####Configure Development Machine
 
 - ~~**Install:** Eclipse Standard - Version 4.4 ([#29](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/29))~~
 - ~~**Install:** Java Development Kit (JDK) - Version 8 ([#30](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/30))~~
-- **Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))
-- **Configure:** SPDX Eclipse Plugin Local Instance ([#53](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/53))
 
 Development
 -----------
@@ -46,13 +40,11 @@ Documentation
     - Update Milestone 4 ([22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22))
  - Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))
  - ~~Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))~~
- - Add Merging Procedures ([#35](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/35))
- - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
  - Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))
 - Stakeholders
  - ~~Update Stakeholders **(No Changes Needed)**~~
 - Team Members
- - Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))
+ - ~~Update Change Log ([#33](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/33))~~
  - ~~Update Communication Plan ([#44](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/44))~~
  - ~~Update Roles ([#43](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/43))~~
 
