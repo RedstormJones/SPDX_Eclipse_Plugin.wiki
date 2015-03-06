@@ -3,13 +3,14 @@ _ _ _
 
 #### Java Development Kit (JDK) -- version 1.8 or higher
 The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
- > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) wepage onto your local machine. Then change directory to the location where you would like the JDK to be installed and move the `.tar.gz` archive binary to that current directory.
+ > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) webpage onto your local machine. 
+
+ > Then change directory to the location where you would like the JDK to be installed and move the `.tar.gz` archive binary to that current directory.
 
  > Once placed in the desired location, run the following command to unpack the tarball and install the JDK: <br>
   * **`tar zxvf jdk-8u40-linux-x64.tar.gz`**
 
-
-* For more information on the JavaSE version 8, visit the [Java Platform Standard Edition 8](https://docs.oracle.com/javase/8/docs/) Documentation webpages.
+* For more information on the JavaSE version 8, visit the [Java Platform Standard Edition 8](https://docs.oracle.com/javase/8/docs/) Documentation webpages. 
 * After installing, remember to remove the original `.tar.gz` file to save on disk space.
 
 <br>
@@ -39,4 +40,3 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
 To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
   - **sudo apt-get install git**
 
-_ _ _
