@@ -1,7 +1,11 @@
 ##### To simplify the installation process for the [FOSSology+SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), ensure that the following applications/services have already been installed in the local development environment by stepping through the listed command(s) or bullet instructions: 
 _ _ _
 
-#### Java Development Kit (JDK) -- version 1.8 or higher
+
+PREREQUISITES LIST|
+-------------------
+
+#### Java Development Kit (JDK) -- version 1.8 or higher 
 The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
  > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) webpage onto your local machine. 
 
