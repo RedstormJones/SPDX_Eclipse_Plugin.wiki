@@ -5,11 +5,11 @@ Configuration
 
 #####Development Machine 
 
-- **Setup:** Development Machine ([#52](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))
+- ~~**Setup:** Development Machine ([#52](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/52))~~
 
 #####Configure Development Machine
 
-- **Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))
+- ~~**Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))~~
 - **Configure:** SPDX Eclipse Plugin Local Instance ([#53](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/53))
 
 Development
