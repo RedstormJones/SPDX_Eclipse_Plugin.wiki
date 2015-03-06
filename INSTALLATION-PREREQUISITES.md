@@ -40,3 +40,4 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
 To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
   - **sudo apt-get install git**
 
+---
