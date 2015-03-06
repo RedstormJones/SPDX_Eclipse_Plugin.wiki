@@ -15,7 +15,7 @@ Configuration
 Development
 -----------
 
-- Add Source Folder / Code to Dev Branch ([#61](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/61))
+- ~~Add Source Folder / Code to Dev Branch ([#61](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/61))~~
 
 Documentation
 -------------
