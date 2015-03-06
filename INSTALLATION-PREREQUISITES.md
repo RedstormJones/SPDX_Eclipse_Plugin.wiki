@@ -6,7 +6,7 @@ The JDK provides a full featured environment for developing and deploying java c
  > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) wepage onto your local machine. Then change directory to the location where you would like the JDK to be installed and move the `.tar.gz` archive binary to that current directory.
 
  > Once placed in the desired location, run the following command to unpack the tarball and install the JDK: <br>
-  `tar zxvf jdk-8u40-linux-x64.tar.gz`
+  * **`tar zxvf jdk-8u40-linux-x64.tar.gz`**
 
 
 * For more information on the JavaSE version 8, visit the [Java Platform Standard Edition 8](https://docs.oracle.com/javase/8/docs/) Documentation webpages.
