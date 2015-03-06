@@ -1,5 +1,16 @@
-##### To assist with the installation process for the [FOSSology+SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), ensure that the following applications/services have already been installed on your machine by executing (if necessary) the specified commands:
+##### To simplify the installation process for the [FOSSology+SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin), ensure that the following applications/services have already been installed in the local development environment by stepping through the listed command(s) or bullet instructions: 
 _ _ _
+
+#### Java Development Kit (JDK) -- version 1.8 or higher
+The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
+ * Download the Java Platform (JDK) 8u40 `.tar.gz` file from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) wepage onto your local machine.
+ * Then, change directory to the location where you would like the JDK to be installed and move the *.tar.gz* archive binary to that current directory.
+ * Once placed in the desired location, run the following command to unpack the tarball and install the JDK
+      - **tar zxvf jdk-8u40-linux-x64.tar.gz**
+  * For more information on the JavaSE version 8, visit the [Java Platform Standard Edition 8](https://docs.oracle.com/javase/8/docs/) Documentation webpages.
+
+ * After installing, remember to remove the original .tar.gz file to save on disk space.
+
 #### A Text Editor
 A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
   - **sudo apt-get install vim**
