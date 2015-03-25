@@ -40,9 +40,9 @@ Documentation
     - ~~Update Milestone 2 ([#20](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/20))~~
     - Update Milestone 3 ([#21](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/21))
     - Update Milestone 4 ([22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22))
- - Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))
+ - ~~Add Data Flow Diagram ([#23](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/23))~~
  - ~~Add Code Contribution Plan ([#40](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/40))~~
- - Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))
+ - ~~Add Code Style Guide ([#31](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/31))~~
 - Stakeholders
  - ~~Update Stakeholders **(No Changes Needed)**~~
 - Team Members
