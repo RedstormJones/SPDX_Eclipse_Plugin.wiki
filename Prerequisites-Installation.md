@@ -63,6 +63,7 @@ A text editor will be needed to modify configuration files during the installati
 To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
   - **sudo apt-get install git**
 
+<br>
 #### Python v2.7
 To install python2.7 run the following command:
   - **sudo apt-get install python2.7**
