@@ -24,7 +24,7 @@ A text editor will be needed to modify configuration files during the installati
 
 <br>
 #### Perl Text::Template
-FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output.
+FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
   - **sudo perl -MCPAN -e shell**
   - **cpan[1]> install Text::Template**
     - To exit the CPAN shell type **'q'** or **'quit'** and press enter
@@ -40,8 +40,25 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
   - **sudo apt-get install postgresql**
 
 <br>
+#### MySQL Database
+DoSOCS utilizes a MySQL database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install a MySQL database instance, execute the following commands:
+  - **sudo apt-get install mysql-sever-5.6**
+    - During the install, you should be prompted to set the password for root and it's highly recommended that you take this chance to do so.
+    - After the install is finished, verify you can log in to the MySQL database by running the next command
+
+  - **mysql -u root -p**
+    - This will prompt you for root's password and should log you in successfully. Log out with **\q** and run the next command to ensure the MySQLdb module is installed
+
+  - **sudo apt-get install python-mysqldb**
+
+<br>
 #### Git
 To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
   - **sudo apt-get install git**
+
+<br>
+#### Python v2.7
+To install python2.7 run the following command:
+  - **sudo apt-get install python2.7**
 
 ---
