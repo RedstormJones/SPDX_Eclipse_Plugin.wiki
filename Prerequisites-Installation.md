@@ -18,18 +18,6 @@ The JDK provides a full featured environment for developing and deploying java c
 * After installing, remember to remove the original `.tar.gz` file to save on disk space.
 
 <br>
-#### A Text Editor
-A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
-  - **sudo apt-get install vim**
-
-<br>
-#### Perl Text::Template
-FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
-  - **sudo perl -MCPAN -e shell**
-  - **cpan[1]> install Text::Template**
-    - To exit the CPAN shell type **'q'** or **'quit'** and press enter
-
-<br>
 #### Apache Web Server
 To utilize FOSSology through it's web UI you will need to have a web server application installed and listening on localhost, port 80. See the [Apache download webpage](http://httpd.apache.org/download.cgi) for further installation information.
   - **sudo apt-get install apache2**
@@ -41,7 +29,7 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
 
 <br>
 #### MySQL Database
-DoSOCS utilizes a MySQL database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install a MySQL database instance, execute the following commands:
+DoSOCS utilizes a MySQL database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install and configure a MySQL database instance, execute the following set of commands:
   - **sudo apt-get install mysql-sever-5.6**
     - During the install, you should be prompted to set the password for root and it's highly recommended that you take this chance to do so.
     - After the install is finished, verify you can log in to the MySQL database by running the next command
@@ -50,6 +38,18 @@ DoSOCS utilizes a MySQL database for caching recently scanned SPDX documents. Th
     - This will prompt you for root's password and should log you in successfully. Log out with **\q** and run the next command to ensure the MySQLdb module is installed
 
   - **sudo apt-get install python-mysqldb**
+
+<br>
+#### Perl Text::Template
+FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
+  - **sudo perl -MCPAN -e shell**
+  - **cpan[1]> install Text::Template**
+    - To exit the CPAN shell type **'q'** or **'quit'** and press enter
+
+<br>
+#### A Text Editor
+A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
+  - **sudo apt-get install vim**
 
 <br>
 #### Git
