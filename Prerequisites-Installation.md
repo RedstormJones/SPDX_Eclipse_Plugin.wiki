@@ -28,7 +28,7 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
   - **sudo apt-get install postgresql**
 
 <br>
-#### MySQL Instance
+#### MySQL
 DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install and configure an instance of MySQL, execute the following set of commands:
   - **sudo apt-get install mysql-sever-5.6**
     - During the install, you should be prompted to set the password for root and it's highly recommended that you take this chance to do so. After the install is finished, verify you can log in to the MySQL database by running the next command
@@ -38,12 +38,13 @@ DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX do
 
   - **sudo apt-get install python-mysqldb**
 
+<br>
   - Lastly, the SPDX database tables need to be created within MySQL and populated with the necessary information. Download the [SPDX2.sql](https://github.com/vkambhampaty/SPDX-2.0/blob/master/SQL/SPDX2.sql) file from the [SPDX 2.0 Database](https://github.com/vkambhampaty/SPDX-2.0) repository and execute the .sql file like:
-  - **mysql -u root -p**
-    - Enter password to login. The terminal prompt should change to:
-  - **mysql>**
-    - Then execute the following command:
-  - **mysql> source SPDX2.sql**
+    - **mysql -u root -p**
+      - Enter password to login. The terminal prompt should change to:
+    - **mysql>**
+      - Then execute the following command:
+    - **mysql> source SPDX2.sql**
 
 <br>
 #### Perl Text::Template
@@ -62,7 +63,6 @@ A text editor will be needed to modify configuration files during the installati
 To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
   - **sudo apt-get install git**
 
-<br>
 #### Python v2.7
 To install python2.7 run the following command:
   - **sudo apt-get install python2.7**
