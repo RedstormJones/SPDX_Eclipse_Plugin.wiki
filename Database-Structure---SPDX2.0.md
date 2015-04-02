@@ -1,1 +1,2 @@
-hello
+
+##### The .sql file and directions for setting up a SPDX database in MySQL under the 2.0 specification can be found at the [Database-SPDX2.0](https://github.com/socs-dev-env/Database-SPDX2.0) Github repo.
