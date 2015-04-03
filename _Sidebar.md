@@ -24,7 +24,7 @@ _ _ _
 
 [Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
 * Recommended Installs
-  * [Prerequisite Intallation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/INSTALLATION-PREREQUISITES)
+  * [Prerequisite Intallation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
 * Required Installs
   * [FOSSology+SPDX Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology+SPDX%20Installation)
     - [FOSSology Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology-Install)
