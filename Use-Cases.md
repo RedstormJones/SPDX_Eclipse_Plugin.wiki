@@ -56,5 +56,3 @@
         2. User specifies the path to the Eclipse project to be scanned in the SPDX plugin target input field and clicks 'Start' <br>
         3. The SPDX plugin commands FOSSology+SPDX to scan the project with the options set for SPDX file output <br>
         4. The SPDX plugin receives the new SPDX file from FOSSology+SPDX and places it in the project's directory, overwriting the original SPDX file
-
---
