@@ -1,4 +1,4 @@
-### Use Case 1
+### Use Case #1
 #####TITLE:  A User Installs SPDX Eclipse Plugin
   1. **NAME:** Install SPDX Eclipse Plugin<br>
   2. **DESCRIPTION:** A developer using Eclipse IDE for open source software projects installs the SPDX Plugin for maintaining lincensing & copyright information within their source code.<br>
@@ -18,7 +18,7 @@
 
 --
 
-### Use Case 2
+### Use Case #2
 #####TITLE:  A User Creates an SPDX File for a new Eclipse Project
   1. **NAME:** Create SPDX File for new Eclipse project<br>
   2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to create an SPDX file for the licensing & copyright information in the project source code<br>
@@ -39,7 +39,7 @@
 
 --
 
-### Use Case 3
+### Use Case #3
 #####TITLE:  A User Updates an SPDX File for an Eclipse Project
   1. **NAME:** Update SPDX File for Eclipse Project<br>
   2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to update an existing SPDX file for the licensing & copyright information in the project source code<br>
