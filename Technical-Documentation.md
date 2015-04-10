@@ -5,7 +5,6 @@ Stakeholders
 Team Members
 ---
 - [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Communication-Plan) 
-- [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
 - [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
 
 Implementation Strategy
@@ -15,6 +14,7 @@ Implementation Strategy
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
 - [How To Contribute](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/How-To-Contribute)
+- [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
 - [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
 
 Use Cases
