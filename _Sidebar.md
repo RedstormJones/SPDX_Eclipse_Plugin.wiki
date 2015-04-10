@@ -23,6 +23,10 @@
 --
 
 [Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Setup-Guide)
+
+--
+
+[Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community)
 * Recommended Installs
   * [Prerequisite Intallation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
 * Required Installs
@@ -31,7 +35,3 @@
     - [SPDX Module Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/SPDX-Module-Install)
   - [DoSOCS Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/DoSOCS-Installation)
   * [Eclipse IDE Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Eclipse-IDE-Installation)
-
---
-
-[Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community)
