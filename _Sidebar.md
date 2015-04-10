@@ -28,7 +28,7 @@
 
 --
 
-[Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community)
+[Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community)
 * Recommended Installs
   * [Prerequisite Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
 * Required Installs
