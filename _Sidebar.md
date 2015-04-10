@@ -22,7 +22,7 @@
 
 --
 
-[Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Setup-Guide)
+[Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)
 
 --
 
