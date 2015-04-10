@@ -32,4 +32,6 @@
   - [DoSOCS Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/DoSOCS-Installation)
   * [Eclipse IDE Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Eclipse-IDE-Installation)
 
+--
+
 [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community)
