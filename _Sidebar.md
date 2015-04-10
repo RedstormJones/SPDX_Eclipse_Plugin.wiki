@@ -1,4 +1,4 @@
-####Wiki Table of Contents
+####Table of Contents
 
 [Home](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
 
