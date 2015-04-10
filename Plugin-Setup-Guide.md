@@ -5,12 +5,12 @@ To setup your local version of the SPDX Eclipse Plugin please follow this step b
 
 <br>
 
-### <a name="install">Install SPDX Eclipse Plugin</a>
+<a name="install">Install SPDX Eclipse Plugin</a>
 --
 
 More information to come.
 
-### <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
+<a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
 
 More information to come.
