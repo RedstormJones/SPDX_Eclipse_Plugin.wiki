@@ -22,7 +22,7 @@
 
 _ _ _
 
-[Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
+[Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Setup-Guide)
 * Recommended Installs
   * [Prerequisite Intallation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
 * Required Installs
