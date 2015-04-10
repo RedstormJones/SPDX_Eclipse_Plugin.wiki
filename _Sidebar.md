@@ -23,12 +23,13 @@
 --
 
 [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)
+* [Install SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide/)
 
 --
 
 [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community)
 * Recommended Installs
-  * [Prerequisite Intallation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
+  * [Prerequisite Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites%20Installation)
 * Required Installs
   * [FOSSology+SPDX Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology+SPDX%20Installation)
     - [FOSSology Install](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology-Install)
