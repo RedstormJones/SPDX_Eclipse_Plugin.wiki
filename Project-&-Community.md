@@ -1,7 +1,11 @@
-* [Prerequisites Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Prerequisites Installation)
+The SPDX Eclipse Plugin team is proud to work with the open source community to deliver a plugin that simplifies the process of finding licensing and copyright information in software files.
 
-* [FOSSology+SPDX Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/FOSSology+SPDX%20Installation)
+<br>
+<a name="contribute">How to Contribute</a>
+--
 
-* [DoSOCS Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/DoSOCS-Installation)
+**Thank you for your interest in improving and also contributing to the SPDX Eclipse Plugin**.  
 
-* [Eclipse IDE Installation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Eclipse-IDE-Installation)
+In order for you to make intellectual property contributions now or in the future to the SPDX Eclipse Plugin, you must agree to and sign our Contributor License Agreement ("CLA"). Once completed, it must be emailed to rbeasley@unomaha.edu. Once you have submitted your CLI to rbeasley@unomaha.edu, please allow 5 business days for the SPDX Eclipse Plugin administrators to approve or deny it. If you have any questions about this agreement, licensing, or anything related to intellectual property for the SPDX Eclipse Plugin, please send an email to rbeasley@unomaha.edu.
+
+If your CLI has been approved, you may submit pull requests and begin working on current issues for the SPDX Eclipse Plugin.
