@@ -1,4 +1,6 @@
-In order to correctly install
+To setup your local version of the SPDX Eclipse Plugin please follow this guide step by step.
 
-Prerequisites
----
+|&nbsp;&nbsp;[Install SPDX Eclipse Plugin](Install SPDX Eclipse Plugin)&nbsp;&nbsp;|&nbsp;&nbsp;Upgrade SPDX Eclipse Plugin Version&nbsp;&nbsp;|
+| :-------: | :-------: |
+
+### Install SPDX Eclipse Plugin ###
