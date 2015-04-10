@@ -6,4 +6,4 @@ SPDX Eclipse Plugin Wiki
 |&nbsp;&nbsp;Technical Documentation&nbsp;&nbsp;|&nbsp;&nbsp;Plugin Setup Guide&nbsp;&nbsp;|&nbsp;&nbsp;Project & Community&nbsp;&nbsp;|
 | :-------: | :-------: | :-------: |
 |![Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/technical_documentation.jpg)|![Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_guide.jpg) | ![Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/project_community.jpg)
-|[Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)| [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Setup-Guide)| [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community) |
+|[Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)| [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)| [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project_Community) |
