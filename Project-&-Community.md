@@ -14,4 +14,17 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="development">Setup Development Environment</a>
 --
 
+|&nbsp;&nbsp;[Install Prerequisite Software](#prerequisite)&nbsp;&nbsp;|&nbsp;&nbsp;[Setup Development Environment](#development)&nbsp;&nbsp;|
+| :-------: | :-------: |
+
+<br>
+
+<a name="prerequisite">Install Prerequisite Software</a>
+--
+
+Please install or validate the following software  been installed in the local development environment by stepping through the listed command(s) or bullet instructions: 
+
+<a name="development">Setup Development Environment</a>
+--
+
 More information to come.
