@@ -22,7 +22,7 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
-Please install or validate the following software  been installed in the local development environment by stepping through the listed command(s) or bullet instructions: 
+More information to come.
 
 <a name="environment">Setup Development Environment</a>
 --
