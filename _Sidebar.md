@@ -30,3 +30,5 @@
 [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community)
 * [How to Contribute](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community/#contribute)
 * [Setup Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community/#development)
+ * [Install Prerequisite Software](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community/#prerequisite)
+ * [Setup Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community/#environment)
