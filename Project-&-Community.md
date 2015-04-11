@@ -6,7 +6,7 @@ The SPDX Eclipse Plugin team is proud to work with the open source community to 
 
 **Thank you for your interest in improving and also contributing to the SPDX Eclipse Plugin**.  
 
-In order for you to make intellectual property contributions now or in the future to the SPDX Eclipse Plugin, you must agree to and sign our Contributor License Agreement ("CLA"). Once completed, it must be emailed to rbeasley@unomaha.edu. Once you have submitted your CLI to rbeasley@unomaha.edu, please allow up to 5 business days for the SPDX Eclipse Plugin administrators to approve or deny it. If you have any questions about this agreement, licensing, or anything related to intellectual property for the SPDX Eclipse Plugin, please send an email to rbeasley@unomaha.edu.
+In order for you to make intellectual property contributions now or in the future to the SPDX Eclipse Plugin, you must agree to and sign our [Contributor License Agreement](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Documents/contributor_license_agreement.md) ("CLA"). Once completed, it must be emailed to rbeasley@unomaha.edu. Once you have submitted your CLI to rbeasley@unomaha.edu, please allow up to 5 business days for the SPDX Eclipse Plugin administrators to approve or deny it. If you have any questions about this agreement, licensing, or anything related to intellectual property for the SPDX Eclipse Plugin, please send an email to rbeasley@unomaha.edu.
 
 If your CLI has been approved, you may submit pull requests and begin working on current issues for the SPDX Eclipse Plugin.
 
