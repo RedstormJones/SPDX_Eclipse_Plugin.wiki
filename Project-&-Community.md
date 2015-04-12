@@ -29,54 +29,68 @@ More information to come.
 <a name="environment">Setup Development Environment</a>
 --
 
-
-
-#### Step #0
+To setup your local development environment, please open Eclipse and perform the following steps:
 
 #### Step #1
 
+Select File and then click Import.
+
 ![Step #1](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_1.jpg)
+<br>
 
 #### Step #2
 
+Open the Git folder, select the Projects from Git option, and click next.
+
 ![Step #2](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_2.jpg)
+<br>
 
 #### Step #3
 
 ![Step #3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_3.jpg)
+<br>
 
 #### Step #4
 
 ![Step #4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_4.jpg)
+<br>
 
 #### Step #5
 
 ![Step #5](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_5.jpg)
+<br>
 
 #### Step #6
 
 ![Step #6](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_6.jpg)
+<br>
 
 #### Step #7
 
 ![Step #7](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_7.jpg)
+<br>
 
 #### Step #8
 
 ![Step #8](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_8.jpg)
+<br>
 
 #### Step #9
 
 ![Step #9](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_9.jpg)
+<br>
 
 #### Step #10
 
 ![Step #10](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_10.jpg)
+<br>
 
 #### Step #11
 
 ![Step #11](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_11.jpg)
+<br>
 
 #### Step #12
 
 ![Step #12](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_12.jpg)
+<br>
