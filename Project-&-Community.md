@@ -64,7 +64,7 @@ Enter the following information into the respective sections:
 **Connection**<br>
 *Protocol:* https<br>
 
-**Authentication**:<br>
+**Authentication**<br>
 *User:* Github Username<br>
 *Password:* Github Password<br><br>
 
