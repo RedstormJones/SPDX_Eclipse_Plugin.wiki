@@ -22,6 +22,8 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
+To simplify the configuration process, please install or ensure the following applications/services have been installed on your in the local development environment by stepping through the listed command(s) or bullet instructions: 
+
 <br>
 #### Java Development Kit (JDK) -- Version 1.8 
 The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
