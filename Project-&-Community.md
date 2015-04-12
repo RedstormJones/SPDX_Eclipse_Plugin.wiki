@@ -98,15 +98,21 @@ Once this information is filled in, click next.
 
 #### Step #7
 
+Wait for the repository branches to be downloaded locally to the specified location.
+
 ![Step #7](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_7.jpg)
 <br>
 
 #### Step #8
 
+Select Import Existing Projects option under Wizard for project import section and click next.
+
 ![Step #8](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_8.jpg)
 <br>
 
 #### Step #9
+
+
 
 ![Step #9](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_9.jpg)
 <br>
