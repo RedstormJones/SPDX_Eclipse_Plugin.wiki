@@ -54,7 +54,7 @@ Select the Clone URI option and click next.
 
 #### Step #4
 
-Enter the following information into the respective sections:
+Enter the following information into their respective sections:
 
 **Location**<br>
 *URI:* https://github.com/TCF-30/SPDX_Eclipse_Plugin.git<br>
