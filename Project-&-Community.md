@@ -11,7 +11,7 @@ In order for you to make intellectual property contributions now or in the futur
 If your CLI has been approved, you may begin working on current issues and submit pull requests for the SPDX Eclipse Plugin.
 
 <br>
-<a name="development">Setup Development Environment</a>
+<a name="development">Development Environment</a>
 --
 
 |&nbsp;&nbsp;[Install Prerequisite Software](#prerequisite)&nbsp;&nbsp;|&nbsp;&nbsp;[Setup Development Environment](#environment)&nbsp;&nbsp;|
