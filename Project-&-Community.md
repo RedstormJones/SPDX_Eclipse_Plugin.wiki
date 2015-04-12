@@ -54,6 +54,22 @@ Select the Clone URI option and click next.
 
 #### Step #4
 
+Enter the following information into the respective sections:
+
+**Location**<br>
+*URI:* https://github.com/TCF-30/SPDX_Eclipse_Plugin.git<br>
+*Host:* github.com<br>
+*Repository Path:* /TCF-30/SPDX_Eclipse_Plugin.git<br>
+
+**Connection**<br>
+*Protocol:* https<br>
+
+**Authentication**:<br>
+*User:* Github Username<br>
+*Password:* Github Password<br><br>
+
+Once this information is filled in, click next. 
+
 ![Step #4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_4.jpg)
 <br>
 
