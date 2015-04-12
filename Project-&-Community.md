@@ -27,4 +27,42 @@ More information to come.
 <a name="environment">Setup Development Environment</a>
 --
 
-More information to come.
+#### Step 1
+
+![Step 1](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_1.jpg)
+
+#### Step 2
+
+![Step 2](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_2.jpg)
+
+#### Step 3
+
+![Step 3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_3.jpg)
+
+#### Step 4
+
+![Step 4](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_4.jpg)
+
+#### Step 5
+
+![Step 5](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_5.jpg)
+
+#### Step 6
+
+![Step 6](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_6.jpg)
+
+#### Step 7
+
+![Step 7](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_7.jpg)
+
+#### Step 8
+
+![Step 8](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_8.jpg)
+
+#### Step 9
+
+![Step 9](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_9.jpg)
+
+#### Step 10
+
+![Step 10](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_10.jpg)
