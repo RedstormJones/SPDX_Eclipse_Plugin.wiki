@@ -11,7 +11,7 @@ If your CLI has been approved, you may begin working on current issues and submi
 **Thank you for your interest in improving and also contributing to the SPDX Eclipse Plugin**.  
 
 <br>
-<a name="development">Development Environment</a>
+<a name="development">Configure Development Environment</a>
 --
 
 In order to contribute to the SPDX Eclipse Plugin you must be running one of the following Distros: 
