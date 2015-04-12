@@ -47,6 +47,8 @@ Open the Git folder, select the Projects from Git option, and click next.
 
 #### Step #3
 
+Select the Clone URI option and click next.
+
 ![Step #3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_3.jpg)
 <br>
 
