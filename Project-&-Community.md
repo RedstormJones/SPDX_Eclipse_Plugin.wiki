@@ -14,9 +14,15 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="development">Development Environment</a>
 --
 
-In order to contribute to the SPDX Eclipse Plugin you must uDistro/Release you are installing/upgrading.
+In order to contribute to the SPDX Eclipse Plugin you must be running one of the following Distros:
 
-
+|&nbsp;&nbsp;Distro/Version&nbsp;&nbsp;|
+| :-------: |
+| Debian 6.0 "Squeeze"/7.0 'Wheezy" |
+| Ubuntu 12.04/12.10/13.04/13.10/14.04 |
+| Fedora 18/19/20 |
+| RHEL6.x/CentOS |
+<br>
 
 |&nbsp;&nbsp;[Install Prerequisite Software](#prerequisite)&nbsp;&nbsp;|&nbsp;&nbsp;[Setup Development Environment](#environment)&nbsp;&nbsp;|
 | :-------: | :-------: |
