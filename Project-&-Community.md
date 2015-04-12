@@ -75,10 +75,14 @@ Once this information is filled in, click next.
 
 #### Step #5
 
+Check all checkboxes which reference particular branches for the repository and click next. 
+
 ![Step #5](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_5.jpg)
 <br>
 
 #### Step #6
+
+
 
 ![Step #6](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_6.jpg)
 <br>
