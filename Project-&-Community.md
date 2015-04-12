@@ -14,6 +14,10 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="development">Development Environment</a>
 --
 
+In order to contribute to the SPDX Eclipse Plugin you must uDistro/Release you are installing/upgrading.
+
+
+
 |&nbsp;&nbsp;[Install Prerequisite Software](#prerequisite)&nbsp;&nbsp;|&nbsp;&nbsp;[Setup Development Environment](#environment)&nbsp;&nbsp;|
 | :-------: | :-------: |
 
