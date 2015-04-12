@@ -22,6 +22,7 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
+<br>
 #### Java Development Kit (JDK) -- Version 1.8 
 The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
  > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) webpage onto your local machine. 
@@ -88,6 +89,8 @@ To install python2.7 run the following command:
 
 <a name="environment">Setup Development Environment</a>
 --
+
+<br>
 
 To setup your local development environment, please open Eclipse and perform the following steps:
 
