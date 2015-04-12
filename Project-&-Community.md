@@ -66,7 +66,7 @@ Enter the following information into the respective sections:
 
 **Authentication**<br>
 *User:* Github Username<br>
-*Password:* Github Password<br><br>
+*Password:* Github Password<br>
 
 Once this information is filled in, click next. 
 
