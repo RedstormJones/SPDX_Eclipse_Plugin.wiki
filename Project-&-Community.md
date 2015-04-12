@@ -60,6 +60,32 @@ DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX do
 
 <br>
 
+#### Perl Text::Template
+FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
+  - **sudo perl -MCPAN -e shell**
+  - **cpan[1]> install Text::Template**
+    - To exit the CPAN shell type **'q'** or **'quit'** and press enter
+
+<br>
+
+#### A Text Editor
+A text editor will be needed to modify configuration files during the installation process. Using other text editors besides vim is permitted as this should not affect the FOSSology+SPDX Eclipse Plugin install.
+  - **sudo apt-get install vim**
+
+<br>
+
+#### Git
+To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
+  - **sudo apt-get install git**
+
+<br>
+
+#### Python v2.7
+To install python2.7 run the following command:
+  - **sudo apt-get install python2.7**
+
+<br>
+
 <a name="environment">Setup Development Environment</a>
 --
 
