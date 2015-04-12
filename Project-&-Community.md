@@ -22,7 +22,41 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
-More information to come.
+#### Java Development Kit (JDK) -- Version 1.8 
+The JDK provides a full featured environment for developing and deploying java code using a Java Standard Edition (JavaSE) platform, which includes a Java run-time environment (JRE). To install the JDK follow the instructions below:
+ > Download the Java Platform (JDK) 8u40 `.tar.gz` archive binary from the [Java SE Downloads](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html?ssSourceSiteId=ocomen) webpage onto your local machine. 
+
+ > Then change directory to the location where you would like the JDK to be installed and move the `.tar.gz` archive binary to that current directory.
+
+ > Once placed in the desired location, run the following command to unpack the tarball and install the JDK: <br>
+  * **`tar zxvf jdk-8u40-linux-x64.tar.gz`**
+
+* For more information on the JavaSE version 8, visit the [Java Platform Standard Edition 8](https://docs.oracle.com/javase/8/docs/) Documentation webpages. 
+* After installing, remember to remove the original `.tar.gz` file to save on disk space.
+
+<br>
+
+#### Apache Web Server
+To utilize FOSSology through it's web UI you will need to have a web server application installed and listening on localhost, port 80. See the [Apache download webpage](http://httpd.apache.org/download.cgi) for further installation information.
+  - **sudo apt-get install apache2**
+
+<br>
+
+#### Postgresql Database
+The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for further information.
+  - **sudo apt-get install postgresql**
+
+<br>
+
+#### MySQL
+DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install and configure an instance of MySQL, execute the following set of commands:
+  - **sudo apt-get install mysql-sever-5.6**
+    - During the install, you should be prompted to set the password for root and it's highly recommended that you take this chance to do so. After the install is finished, verify you can log in to the MySQL database by running the next command
+
+  - **mysql -u root -p**
+    - This will prompt you for root's password and should log you in successfully. Log out with **\q** and run the next command to ensure the MySQLdb module is installed
+
+  - **sudo apt-get install python-mysqldb**
 
 <br>
 
