@@ -82,7 +82,16 @@ Check all checkboxes which reference particular branches for the repository and 
 
 #### Step #6
 
+Enter the following information into their respective sections:
 
+**Destination**<br>
+*Directory:* Specify a directory for the SPDX Eclipse plugin source.<br>
+*Initial Branch:* dev<br>
+
+**Configuration**<br>
+*Remote Name:* Specify a random remote name which will be used to call Git commands (irrelevant for configuration)<br>
+
+Once this information is filled in, click next. 
 
 ![Step #6](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_6.jpg)
 <br>
