@@ -66,3 +66,11 @@ More information to come.
 #### Step 10
 
 ![Step 10](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_10.jpg)
+
+#### Step 11
+
+![Step 11](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_11.jpg)
+
+#### Step 12
+
+![Step 12](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_12.jpg)
