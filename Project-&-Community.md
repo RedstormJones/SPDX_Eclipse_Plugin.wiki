@@ -133,7 +133,7 @@ Select File and then select Switch Workspace and click option.
 
 #### Step #12
 
-Click browse and select the directory where the SPDX Eclipse Plugin source is downloaded.  Finally, select the checkbox for Working Sets and then click OK.
+Click browse and select the directory where the SPDX Eclipse Plugin source is downloaded.  Finally, select the checkbox for Working Sets and then click OK.  Your local development environment is now configured. 
 
 ![Step #12](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/setup_development_environment/Step_12.jpg)
 <br>
