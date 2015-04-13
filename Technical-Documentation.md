@@ -1,4 +1,4 @@
-|&nbsp;[Development Schedule](#schedule)&nbsp;|&nbsp;[Stakeholders](#stakeholders)&nbsp;| &nbsp;[Communication Plan](#communication)&nbsp; | &nbsp;[Data Flow Diagram](#diagram)&nbsp; | &nbsp;[Use Cases](#cases)&nbsp; |
+|&nbsp;[Development Schedule](#schedule)&nbsp;|&nbsp;[Stakeholders](#stakeholders)&nbsp;| &nbsp;[Communication Plan](#communication)&nbsp; | &nbsp;[Data Flow Diagram](#diagram1)&nbsp; | &nbsp;[Use Cases](#cases1)&nbsp; |
 | :-------: | :-------: | :-------: | :-------: | :-------: |
 
 <br>
@@ -137,7 +137,7 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
 
 <br>
 
-<a name="diagram">Data Flow Diagram</a>
+<a name="diagram1">Data Flow Diagram</a>
 --
 
 ![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
