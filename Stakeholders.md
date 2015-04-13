@@ -5,6 +5,8 @@ The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a f
 Key Stakeholders
 --
 
+
+
 - Gary O’Neall ([goneall](https://github.com/goneall))
  - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a key stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and software compliance.
 
