@@ -38,19 +38,13 @@ The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a f
 <a name="communication">Communication Plan</a>
 --
 
-A communication plan plays an integral role in keeping a project on task.  In order to promote project efficiency for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) the project administrators developed their own.
+A communication plan plays an integral role in keeping a project on task.  In order to promote project efficiency for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) the project administrators developed their own. 
 
-<br> 
-
-Project Management Methodology
---
+#### Project Management Methodology
 
 To make project communication easier between project administrators and collaborators, the agile scrum project management methodology is used by the team because it promotes rapid development with little documentation required.  Learn more, [here](https://www.scrumalliance.org/why-scrum).
 
-<br>
-
-Team Meetings & Communication
---
+#### Team Meetings & Communication
 
 The project administrators currently host 3 types of meetings to gauge project progress, outlined below:
 
