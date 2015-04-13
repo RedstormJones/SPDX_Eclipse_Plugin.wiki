@@ -5,14 +5,14 @@ A communication plan plays an integral role in keeping a project on task.  In or
 Project Management Methodology
 --
 
-To make project communication easier between project administrators and collaborators, the agile scrum project management methodology was chosen because it promotes rapid development with little documentation required.  Learn more, [here](https://www.scrumalliance.org/why-scrum).
+To make project communication easier between project administrators and collaborators, the agile scrum project management methodology is used by the team because it promotes rapid development with little documentation required.  Learn more, [here](https://www.scrumalliance.org/why-scrum).
 
 <br>
 
 Team Meetings & Communication
 --
 
-The project administrators will host 3 types of meetings to gauge project progress, outlined below:
+The project administrators currently host 3 types of meetings to gauge project progress, outlined below:
 
 <br>
 
@@ -22,4 +22,6 @@ The project administrators will host 3 types of meetings to gauge project progre
 | Backlog Refinement | <ul><li>Backlog Grooming</li></ul> | In-Person | Weekly | Mon, 4:30 pm - 5:30 pm |
 | Retrospective | | In-Person | Monthly | 1st Mon of Month, 4:45 pm - 5:30 pm | 
 
-Outside of team meetings, the project team will also communicate by exchanging emails to prompt an immediate response.
+<br>
+
+If you would like to take part in team meetings, please contact rbeasley@unomaha.edu.
