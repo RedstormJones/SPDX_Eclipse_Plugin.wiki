@@ -1,4 +1,4 @@
-Development for Version 1.0 of the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has been broken down into four milestones, each of which having their own objectives:
+Development for the [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has been broken down into four milestones, each of which having their own objectives:
 
 - ~~[Milestone 1 (February 2nd, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-1)~~
 - ~~[Milestone 2 (March 4th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-2)~~
