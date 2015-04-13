@@ -1,4 +1,4 @@
-|&nbsp;[Development Schedule](#schedule)&nbsp;|&nbsp;[Stakeholders](#stakeholders)&nbsp;| &nbsp;[Communication Plan](#communication)&nbsp; | &nbsp;[Data Flow Diagram](#diagram1)&nbsp; | &nbsp;[Use Cases](#cases1)&nbsp; | | &nbsp;[Administrator Roles](#administrator_roles)&nbsp; |
+|&nbsp;[Development Schedule](#schedule)&nbsp;|&nbsp;[Stakeholders](#stakeholders)&nbsp;| &nbsp;[Communication Plan](#communication)&nbsp; | &nbsp;[Data Flow Diagram](#diagram1)&nbsp; | &nbsp;[Use Cases](#cases1)&nbsp; | &nbsp;[Administrator Roles](#administrator_roles)&nbsp; |
 | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
 
 <br>
