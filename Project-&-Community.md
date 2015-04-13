@@ -10,6 +10,14 @@ If your CLI has been approved, you may begin working on current issues and submi
 
 **Thank you for your interest in improving and also contributing to the SPDX Eclipse Plugin**.  
 
+#### Current Project Administrators
+ - Tyler Filkins ([TCF-30](https://github.com/TCF-30))
+ - Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
+ - Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
+
+#### Current Project Contributors
+ - None
+
 <br>
 <a name="development">Configure Development Environment</a>
 --
