@@ -1,9 +1,7 @@
-Implementation
+Implementation Strategy
 --
 
-####Development Schedule
-
-Development for the plugin has been broken down into four milestones, each of which having their own objectives:
+Development for the plugin has been broken down into four milestones with respective due dates and objectives to complete:
 
 - ~~[Milestone 1 (February 2nd, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-1)~~
 - ~~[Milestone 2 (March 4th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-2)~~
