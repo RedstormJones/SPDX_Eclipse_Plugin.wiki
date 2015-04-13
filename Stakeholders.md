@@ -16,7 +16,7 @@ Secondary Stakeholders
 --
 
 - [Source Auditor](http://www.sourceauditor.com/About-us.php)
- - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder and may be indirectly impacted by the SPDX Eclipse Plugin when utilizing many SPDX tools Gary O’Neall, developed.  Additionally, Black Duck developers may use this plugin while developing new tools and software in the future.
+ - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder and may be indirectly impacted by the SPDX Eclipse Plugin when utilizing many SPDX tools Gary O’Neall, developed.
 - [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
  - Many individuals that contribute to the Linux Foundation's SPDX workgroup may be indirectly impacted to use the SPDX Eclipse Plugin when solving complex problems for the workgroup, hence the workgroup is a secondary stakeholder.
 
