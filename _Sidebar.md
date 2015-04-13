@@ -7,7 +7,7 @@
  * [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#stakeholders)
  * [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#communication)
  * [Use Cases](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#cases1)
- * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#diagram)
+ * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#diagram1)
 
 --
 
