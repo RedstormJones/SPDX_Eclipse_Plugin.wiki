@@ -8,10 +8,8 @@
  * [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#communication)
  * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data%20Flow%20Diagram)
  * [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
- * [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
  * [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
  * [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
-* Use Cases
  * [Use Case Format](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Case-Format)
  * [Use Cases](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Cases)
 
