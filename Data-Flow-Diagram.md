@@ -1,1 +1,0 @@
-![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
