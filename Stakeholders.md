@@ -1,21 +1,20 @@
-The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few key stakeholders who can significantly influence the plugins development, an arbitrary number of primary stakeholders who would be directly impacted by the plugins outcome and a short list of secondary stakeholders who may be indirectly impacted by the plugins outcome.
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few primary stakeholders who can significantly influence the plugins development, an arbitrary number of primary stakeholders who would be directly impacted by the plugins outcome and a short list of secondary stakeholders who may be indirectly impacted by the plugins outcome.
 
 <br>
 
 Primary Stakeholders
 --
 
-- Eclipse IDE Users
- - Some individuals who develop projects using the Eclipse IDE may be directly impacted by the SPDX Eclipse Plugin.  This would be true if the individuals have an general interest in licensing their code or about software compliance.
+- Gary O’Neall ([goneall](https://github.com/goneall))
+ - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a primary stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and other software compliance tooling.
+-  [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
 
 <br>
 
 Secondary Stakeholders
 --
 
-- Gary O’Neall ([goneall](https://github.com/goneall))
- - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a key stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and software compliance.
 - [Source Auditor](http://www.sourceauditor.com/About-us.php)
- - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder and may be indirectly impacted by the SPDX Eclipse Plugin when utilizing many SPDX tools Gary O’Neall, developed.
-- [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
- - Many individuals that contribute to the Linux Foundation's SPDX workgroup may be indirectly impacted to use the SPDX Eclipse Plugin when solving complex problems for the workgroup, hence the workgroup is a secondary stakeholder.
+ - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder because they may utilize the SPDX Eclipse Plugin utilizing many SPDX tools Gary O’Neall developed.
+- Eclipse IDE Users
+ - Individuals who utilize Eclipse and are also interested in software compliance may use the SPDX Eclipse Plugin to find and add licenses to software projects.
