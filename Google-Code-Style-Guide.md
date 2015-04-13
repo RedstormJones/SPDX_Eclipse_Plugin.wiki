@@ -1,4 +1,0 @@
-- [Source File](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Source-File)
-- [Formatting](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Formatting)
-- [Naming](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Naming)
-- [Programming Pratices](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Programming-Pratices)
