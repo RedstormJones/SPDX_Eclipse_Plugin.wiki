@@ -58,17 +58,11 @@ The project administrators currently host 3 types of meetings to gauge project p
 
 If you would like to take part in team meetings, please contact rbeasley@unomaha.edu.
 
-<a name="diagram">Data Flow Diagram</a>
---
-
-![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
-
 <a name="cases">Use Cases</a>
 --
 
 #### Format
 
-##### Use Case #
 ###### TITLE: [USE CASE TITLE]
   1. **NAME:** [some variation of the title]<br>
   2. **DESCRIPTION:** [brief description of situation, use to provide necessary background]<br>
@@ -140,3 +134,8 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
         2. User specifies the path to the Eclipse project to be scanned in the SPDX plugin target input field and clicks 'Start' <br>
         3. The SPDX plugin commands FOSSology+SPDX to scan the project with the options set for SPDX file output <br>
         4. The SPDX plugin receives the new SPDX file from FOSSology+SPDX and places it in the project's directory, overwriting the original SPDX file
+
+<a name="diagram">Data Flow Diagram</a>
+--
+
+![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
