@@ -1,14 +1,17 @@
 Stakeholders
----
+--
+
 - [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
 
-Team Members
----
+Collaboration
+--
+
 - [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Communication-Plan) 
 - [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
 
 Implementation Strategy
----
+--
+
 - [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Schedule)
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
@@ -17,5 +20,6 @@ Implementation Strategy
 
 Use Cases
 ---
- - [Use Case Format](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use Case Format)
- - [Use Cases](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Cases)
+
+- [Use Case Format](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use Case Format)
+- [Use Cases](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Cases)
