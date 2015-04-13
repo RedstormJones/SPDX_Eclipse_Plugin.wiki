@@ -56,13 +56,11 @@ The project administrators currently host 3 types of meetings to gauge project p
 | Backlog Refinement | <ul><li>Backlog Grooming</li></ul> | In-Person | Weekly | Mon, 4:30 pm - 5:30 pm |
 | Retrospective | | In-Person | Monthly | 1st Mon of Month, 4:45 pm - 5:30 pm | 
 
-<br>
-
 If you would like to take part in team meetings, please contact rbeasley@unomaha.edu.
 
+
+
 - [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
-
-
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
 - [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
