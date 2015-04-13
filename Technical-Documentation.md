@@ -1,5 +1,10 @@
-Implementation Schedule
---
+|&nbsp;&nbsp;[Development Schedule](#schedule)&nbsp;&nbsp;|&nbsp;&nbsp;[Stakeholders](#stakeholders)&nbsp;&nbsp;|
+| :-------: | :-------: |
+
+<br>
+
+<a name="schedule">Development Schedule</a>
+-- 
 
 Implementation for the plugin has been divided into four separate milestones each with different due dates and objectives:
 
@@ -10,10 +15,23 @@ Implementation for the plugin has been divided into four separate milestones eac
 
 <br>
 
-Stakeholders
+<a name="stakeholders">Stakeholders</a>
 --
 
-- [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few primary stakeholders who can significantly influence the plugins development and a couple secondary stakeholders who may be indirectly impacted by the plugins outcome.
+
+#### Primary Stakeholders
+
+- Gary O’Neall ([goneall](https://github.com/goneall))
+ - As the Founder and Principal Consultant for Source Auditor, Gary O'Neall is a primary stakeholder for the SPDX Eclipse Plugin because his general interest in [SPDX Tools](https://spdx.org/tools) and other software compliance tooling.
+-  [Linux Foundation's SPDX Workgroup](http://www.linuxfoundation.org/collaborate/workgroups/spdx)
+
+#### Secondary Stakeholders
+
+- [Source Auditor](http://www.sourceauditor.com/About-us.php)
+ - Because of Source Auditor's interests in software compliance, they are a secondary stakeholder because they may utilize the SPDX Eclipse Plugin utilizing many SPDX tools Gary O’Neall developed.
+- Eclipse IDE Users
+ - Individuals who utilize Eclipse and are also interested in software compliance may use the SPDX Eclipse Plugin to find and add licenses to software projects.
 
 <br>
 
