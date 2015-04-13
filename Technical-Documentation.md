@@ -1,5 +1,5 @@
-|&nbsp;&nbsp;[Development Schedule](#schedule)&nbsp;&nbsp;|&nbsp;&nbsp;[Stakeholders](#stakeholders)&nbsp;&nbsp;| &nbsp;&nbsp;[Communication Plan](#communication)&nbsp;&nbsp; |
-| :-------: | :-------: | :-------: |
+|&nbsp;&nbsp;[Development Schedule](#schedule)&nbsp;&nbsp;|&nbsp;&nbsp;[Stakeholders](#stakeholders)&nbsp;&nbsp;| &nbsp;&nbsp;[Communication Plan](#communication)&nbsp;&nbsp; | &nbsp;&nbsp;[Data Flow Diagram](#diagram)&nbsp;&nbsp; |
+| :-------: | :-------: | :-------: | :-------: |
 
 <br>
 
@@ -58,9 +58,13 @@ The project administrators currently host 3 types of meetings to gauge project p
 
 If you would like to take part in team meetings, please contact rbeasley@unomaha.edu.
 
+<br>
 
+<a name="diagram">Data Flow Diagram</a>
+--
 
-- [Roles](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Roles)
+![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
+
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
 - [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
