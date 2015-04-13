@@ -1,4 +1,4 @@
-Implementation Strategy
+Implementation Schedule
 --
 
 Implementation for the plugin has been divided into four separate milestones each with different due dates and objectives:
