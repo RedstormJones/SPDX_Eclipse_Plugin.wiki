@@ -9,7 +9,6 @@ Team Members
 
 Implementation Strategy
 ---
-- [Development Environment](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Environment)
 - [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Development-Schedule)
 - [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
