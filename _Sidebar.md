@@ -5,6 +5,7 @@
 [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
  * [Development Schedule](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#schedule)
  * [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#stakeholders)
+ * [Communication Plan](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation/#communication)
  * [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data%20Flow%20Diagram)
  * [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
  * [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
