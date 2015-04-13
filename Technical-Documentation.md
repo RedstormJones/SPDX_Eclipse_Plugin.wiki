@@ -65,8 +65,8 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
 
 ![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
 
-- [Data Flow Diagram](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Data Flow Diagram)
-- [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
-- [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
+<a name="diagram">Data Flow Diagram</a>
+--
+
 - [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
 - [Use Cases](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Use-Cases)
