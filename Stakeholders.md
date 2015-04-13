@@ -1,4 +1,4 @@
-The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few primary stakeholders who can significantly influence the plugins development, an arbitrary number of primary stakeholders who would be directly impacted by the plugins outcome and a short list of secondary stakeholders who may be indirectly impacted by the plugins outcome.
+The [SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin) has a few primary stakeholders who can significantly influence the plugins development and a couple secondary stakeholders who may be indirectly impacted by the plugins outcome.
 
 <br>
 
