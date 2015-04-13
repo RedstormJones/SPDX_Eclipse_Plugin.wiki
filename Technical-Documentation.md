@@ -64,6 +64,7 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
 <br>
 
 <a name="administrator_roles">Administrator Roles</a>
+--
 
 Listed below are the current administrators for the SPDX Eclipse Plugin and their respective roles and responsibilities for the project:
 
