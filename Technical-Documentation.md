@@ -8,11 +8,14 @@ Development for the plugin has been broken down into four milestones with respec
 - [Milestone 3 (April 18th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-3)
 - [Milestone 4 (April 29th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-4)
 
+<br>
 
 Stakeholders
 --
 
 - [Stakeholders](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Stakeholders)
+
+<br>
 
 Collaboration
 --
@@ -25,6 +28,8 @@ Collaboration
 - [Database Structure](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Database-Structure---SPDX2.0)
 - [Change Log](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Change-Log)
 - [Code Style Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Code-Style-Guide)
+
+<br>
 
 Use Cases
 --
