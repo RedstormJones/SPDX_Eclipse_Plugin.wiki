@@ -68,10 +68,26 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
 
 #### Format
 
+##### Use Case #
+###### TITLE: [USE CASE TITLE]
+  1. **NAME:** [some variation of the title]<br>
+  2. **DESCRIPTION:** [brief description of situation, use to provide necessary background]<br>
+  3. **PRIMARY ACTOR(S):** [who's goal is being met, has primary interest in outcome]<br>
+  4. **PRE-CONDITIONS:** [required conditions for the use case to occur]<br>
+  5. **POST-CONDITIONS**<br>
+ - **END ON SUCCESS:** [condition required to be met]<br>
+ - **END ON FAILURE:** [condition for which the primary actor's goal was not achieved]<br>
+  6. **MAIN SUCCESS SCENARIO** [the most straight-forward scenario where the primary actor(s) accomplishes their goal]<br>
+ - **FLOW OF EVENTS:**<br>
+        1. step 1  <br>
+        2. step 2  <br>
+        3. step 3  <br>
+        ...
+
 #### Cases
 
-### #1
-#####TITLE:  A User Installs SPDX Eclipse Plugin
+##### #1
+######TITLE:  A User Installs SPDX Eclipse Plugin
   1. **NAME:** Install SPDX Eclipse Plugin<br>
   2. **DESCRIPTION:** A developer using Eclipse IDE for open source software projects installs the SPDX Plugin for maintaining lincensing & copyright information within their source code.<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
@@ -88,8 +104,8 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
           Help -> Install New Software -> Add -> Archive
         3. User travels to where the .zip was downloaded and selects it for install<br>
 
-### #2
-#####TITLE:  A User Creates an SPDX File for a new Eclipse Project
+##### #2
+######TITLE:  A User Creates an SPDX File for a new Eclipse Project
   1. **NAME:** Create SPDX File for new Eclipse project<br>
   2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to create an SPDX file for the licensing & copyright information in the project source code<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
@@ -107,8 +123,8 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
         3. The SPDX plugin commands FOSSology+SPDX to scan the project with the options set for SPDX file output <br>
         4. The SPDX plugin receives the project SPDX file from FOSSology+SPDX and places it in the projects directory
 
-### #3
-#####TITLE:  A User Updates an SPDX File for an Eclipse Project
+##### #3
+######TITLE:  A User Updates an SPDX File for an Eclipse Project
   1. **NAME:** Update SPDX File for Eclipse Project<br>
   2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to update an existing SPDX file for the licensing & copyright information in the project source code<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
