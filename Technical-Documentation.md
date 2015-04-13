@@ -135,6 +135,8 @@ If you would like to take part in team meetings, please contact rbeasley@unomaha
         3. The SPDX plugin commands FOSSology+SPDX to scan the project with the options set for SPDX file output <br>
         4. The SPDX plugin receives the new SPDX file from FOSSology+SPDX and places it in the project's directory, overwriting the original SPDX file
 
+<br>
+
 <a name="diagram">Data Flow Diagram</a>
 --
 
