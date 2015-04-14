@@ -42,3 +42,6 @@ Documentation
 
 - Add Install SPDX Eclipse Plugin Section ([#97](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/97))
 - Add Upgrade SPDX Eclipse Plugin Section ([#98](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/98))
+
+#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community)
+
