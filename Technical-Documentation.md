@@ -13,7 +13,7 @@ Implementation for the plugin has been divided into four separate milestones eac
 
 - ~~[Milestone 1 (February 2nd, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-1)~~
 - ~~[Milestone 2 (March 4th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-2)~~
-- [Milestone 3 (April 18th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-3)
+- [Milestone 3 (April 17th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-3)
 - [Milestone 4 (April 29th, 2015)](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Milestone-4)
 
 <br>
