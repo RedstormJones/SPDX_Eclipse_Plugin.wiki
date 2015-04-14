@@ -16,6 +16,9 @@ Configuration
 Development
 -----------
 
+- ~~Add src/utils Folder ([#88](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/88))~~
+
+
 Documentation
 -------------
 
