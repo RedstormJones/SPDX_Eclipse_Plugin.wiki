@@ -45,5 +45,5 @@ Documentation
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community)
 
-- Update Contributor License Agreement ([#82](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/82))
+- ~~Update Contributor License Agreement ([#82](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/82))~~
 - Add Configure Development Environment ([#86](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/86))
