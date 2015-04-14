@@ -17,7 +17,9 @@ Development
 -----------
 
 - ~~Add src/utils Folder ([#88](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/88))~~
-
+- ~~Add Popup Menu ([#87](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/87))
+- ~~Add Right Click Menu Option ([#84](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/84))
+- ~~Add Clickable Menu Option ([#85](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/85))
 
 Documentation
 -------------
