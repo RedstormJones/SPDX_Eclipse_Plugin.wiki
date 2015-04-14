@@ -10,6 +10,7 @@ Configuration
 #####Configure Development Machine
 
 - ~~**Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))~~
+- **Configure:** DoSOCS Local Instance ([#65](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/65))
 - **Configure:** SPDX Eclipse Plugin Local Instance ([#53](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/53))
 
 Development
