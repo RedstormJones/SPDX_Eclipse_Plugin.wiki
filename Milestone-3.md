@@ -42,6 +42,9 @@ Documentation
 - ~~Update Roles Wiki Page ([#89](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/89))~~
 - ~~Update Stakeholder Wiki Page ([#77](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/77), [#78](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/78), [#79](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/79))~~
 - ~~Update Communication Plan Wiki Page ([#90](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/90))~~
+- Update Use Cases ([#81](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/81))
+- Update Use Cases ([#80](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/80))
+- Update Data Flow Diagram ([#76](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/76))
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)
 
