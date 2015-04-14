@@ -35,5 +35,5 @@ Documentation
 
 - ~~Restructure Wiki Page Sections ([#92](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/92))~~
 - ~~Update Roles Wiki Page ([#89](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/89))~~
-- ~~Update Stakeholder Wiki Page ([#79](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/79), [#77](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/77), [#78](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/78))~~
+- ~~Update Stakeholder Wiki Page ([#77](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/77), [#78](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/78), [#79](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/79))~~
 - ~~Update Communication Plan Wiki Page ([#90](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/90))~~
