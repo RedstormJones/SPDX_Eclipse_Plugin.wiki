@@ -21,5 +21,7 @@ Documentation
 #####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
 - ~~Add Contact Us Section ([#91](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/91))~~
+- ~~Add BECOME A CONTRIBUTOR Section ([#93](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/93))~~
+- ~~Add Installation Section ([#70](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/70))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
