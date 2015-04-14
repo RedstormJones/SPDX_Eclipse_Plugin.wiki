@@ -33,4 +33,4 @@ Documentation
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
 
-- 
+- ~~Restructure Wiki Page Sections ([#92](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/92))~~
