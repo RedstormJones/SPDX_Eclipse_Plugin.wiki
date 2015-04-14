@@ -20,13 +20,6 @@ Documentation
 
 #####[README.md](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/master/README.md)
 
+- ~~Add Contact Us Section ([#91](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/91))~~
+
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
-
-- Implementation Strategy
- - Update Development Environment ([#63](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/63))
- - Update Development Schedule
-    - Update Milestone 3
-    - Update Milestone 4 ([#22](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/22))
- - Add Build Process ([#32](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/32))
-
-#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Installation Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Installation-Documentation)
