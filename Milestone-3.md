@@ -25,4 +25,12 @@ Documentation
 - ~~Add BECOME A CONTRIBUTOR Section ([#93](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/93))~~
 - ~~Add Installation Section ([#70](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/70))~~
 
+#####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki)
+
+- ~~Update Wiki Icons ([#94](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/94))~~
+- ~~Add Project & Community Wiki Page ([#95](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/95))~~
+- ~~Add Plugin Setup Guide Wiki Page ([#96](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/96))~~
+
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Technical Documentation](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Technical-Documentation)
+
+- 
