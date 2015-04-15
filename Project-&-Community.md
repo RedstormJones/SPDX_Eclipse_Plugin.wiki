@@ -22,7 +22,7 @@ If your CLI has been approved, you may begin working on current issues and submi
 <a name="development">Configure Development Environment</a>
 --
 
-In order to contribute to the SPDX Eclipse Plugin your development machine must be running one of the following Distros: 
+In order to contribute to the SPDX Eclipse Plugin your development machine must be running one of the following Distros:
 
 |&nbsp;&nbsp;Distro/Version&nbsp;&nbsp;|
 | :-------: |
