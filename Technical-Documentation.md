@@ -122,10 +122,10 @@ Listed below are the current administrators for the SPDX Eclipse Plugin and thei
  - **END ON FAILURE:** Install failed for SPDX Eclipse plugin<br>
   6. **MAIN SUCCESS SCENARIO**<br>
  - **FLOW OF EVENTS:**<br>
-        1. User downloads source files from the SPDX Eclipse Plugin Github repository packaged as a .tar file<br>
+        1. User downloads source files in .zip format from the SPDX Eclipse Plugin Github repository<br>
         2. User opens up the Install wizard in the Eclipse IDE using the following path starting from the Menu bar:
           Help -> Install New Software -> Add -> Archive
-        3. User travels to where the source files were downloaded and selects the .tar file for install<br>
+        3. User travels to where the source files were downloaded and selects the .zip file for install<br>
 
 ##### #2
 ######TITLE:  A User Creates an SPDX File for a new Eclipse Project
