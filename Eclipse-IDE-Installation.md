@@ -6,7 +6,7 @@
 
 2. Use the following command to move the downloaded package to the /opt directory :
 		
- - **sudo mv eclipse-java-luna-SR2-linux-gtk-x86_64.tar.gz  /opt**
+ - **sudo mv eclipse-java-luna-SR2-linux-gtk-x86_64.tar.gz   /opt/**
 
 
 3. Travel to the /opt directory (execute **cd /opt**)
