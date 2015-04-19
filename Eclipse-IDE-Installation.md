@@ -9,7 +9,7 @@
  - **sudo mv eclipse-java-luna-SR2-linux-gtk-x86_64.tar.gz  /opt**
 
 
-3. Travel to the /opt directory (execute "cd /opt")
+3. Travel to the /opt directory (execute **cd /opt**)
 
 
 4. Unzip and download the Eclipse IDE using the following command :
