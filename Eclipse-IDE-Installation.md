@@ -17,9 +17,9 @@
  - **sudo tar -xvf eclipse-java-luna-SR2-linux-gtk-x86_64.tar.gz**
 
 
-5. You will need to manually add the java runtime files from your JDK directory to the /opt/eclipse/ directory for Eclipse to run. Use the following command to accomplish this, replacing <path-to-jdk> with your path to the jdk/ directory :
+5. You will need to manually add the java runtime files from your JDK directory to the /opt/eclipse/ directory for Eclipse to run. Use the following command to accomplish this, replacing [path-to-jdk] with your path to the jdk/ directory :
 		
- - **sudo cp -R <path-to-jdk>/jre/ /opt/eclipse/**
+ - **sudo cp  -R  [path-to-jdk]/jre/  /opt/eclipse/**
 
 
 6. Create a new file named 'eclipse.desktop' in the /usr/share/applications/ directory by running the following command. Then populate it with the following code :
