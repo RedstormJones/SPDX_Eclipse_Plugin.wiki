@@ -13,4 +13,4 @@ More information to come.
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
 
-More information will be available once version 1.1 is released.
+Upgrade information will be available once version 1.1 of the SPDX Eclipse Plugin is released.
