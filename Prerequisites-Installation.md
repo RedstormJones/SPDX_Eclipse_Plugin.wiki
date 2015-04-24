@@ -30,7 +30,7 @@ The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/
 <br>
 #### MySQL
 DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX documents. This functionality significantly improves the efficiency and performance of scanning numerous and/or large files. To install and configure an instance of MySQL, execute the following set of commands:
-  - **sudo apt-get install mysql-sever-5.6**
+  - **sudo apt-get install mysql-server-5.6**
     - During the install, you should be prompted to set the password for root and it's highly recommended that you take this chance to do so. After the install is finished, verify you can log in to the MySQL database by running the next command
 
   - **mysql -u root -p**
