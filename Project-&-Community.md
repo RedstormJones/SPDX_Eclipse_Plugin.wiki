@@ -13,7 +13,6 @@ If your CLI has been approved, you may begin working on current issues and submi
 #### Current Project Administrators
  - Tyler Filkins ([TCF-30](https://github.com/TCF-30))
  - Ryan Beasley ([ryanbeaz](https://github.com/ryanbeaz)) 
- - Jonathan Freire e Silva ([jonathanPHP](https://github.com/jonathanPHP))
 
 #### Current Project Contributors
  - None
