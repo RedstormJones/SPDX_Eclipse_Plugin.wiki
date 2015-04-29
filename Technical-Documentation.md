@@ -122,47 +122,46 @@ Listed below are the current administrators for the SPDX Eclipse Plugin and thei
         3. User travels to where the source files were downloaded and selects the .zip file for install<br>
 
 ##### #2
-######TITLE:  A User Creates an SPDX File for a new Eclipse Project
-  1. **NAME:** Create SPDX File for new Eclipse project<br>
-  2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to create an SPDX file for the licensing & copyright information in the project source code<br>
+######TITLE:  A User Creates an SPDX Document for a Project File
+  1. **NAME:** Create SPDX Document for Currently Open Eclipse Project File<br>
+  2. **DESCRIPTION:** The user has open source software and copyright/licensing information within a file that is open in the Eclipse IDE editor. The user would like to create an SPDX document for the licensing & copyright information in this currently open file.<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
   4. **PRE-CONDITIONS:**<br>
-    - User must have FOSSology installed and running locally
-    - User must have DoSOCS installed and running locally
-    - User must have Eclipse IDE installed
-    - User must have licensing and/or copyright information in the Eclipse project source code
+    - User must have the SPDX Eclipse plugin installed and working properly.
+    - User must have licensing and/or copyright information in the file that is currently open in the Eclipse editor.
   5. **POST-CONDITIONS**<br>
- - **END ON SUCCESS:** The Eclipse project contains an SPDX file for all licensing & copyright information discovered within the project<br>
- - **END ON FAILURE:** No SPDX file is created and/or no legitimate licensing or copyright information was found during the project repository scan<br>
+ - **END ON SUCCESS:** The Eclipse project repository contains an SPDX/ directory for all SPDX documents created for this particular project. The SPDX/ directory contains a new or updated SPDX document for the currently open file in the Eclipse editor.<br>
+ - **END ON FAILURE:** No SPDX directory or document is created and/or no legitimate licensing or copyright information was found during the project repository scan<br>
   6. **MAIN SUCCESS SCENARIO**<br>
  - **FLOW OF EVENTS:**<br>
-        1. User executes the SPDX Eclipse plugin and the plugin's UI is displayed  <br>
-        2. User specifies the path to the Eclipse project to be scanned in the SPDX plugin target input field and clicks 'Start' <br>
-        3. The SPDX plugin commands FOSSology+SPDX to scan the project with the options set for SPDX file output <br>
-        4. The SPDX plugin receives the project SPDX file from FOSSology+SPDX and places it in the projects directory
+        1. User initiates the creation of a SPDX document using either the right-click popup menu or the Project dropdown menu.  <br>
+        2. User specifies the SPDX document type by selecting either the JSON, RDF, or TAG submenu buttons under the 'Generate SPDX' menu button.  <br>
+        3. The SPDX plugin commands DoSOCS to scan the currently open file.  <br>
+        4. The SPDX plugin receives the SPDX document output from DoSOCS and writes it to a .spdx file in the SPDX/ directory within the project repository.  <br>
+        5. The SPDX plugin refreshes the Eclipse instance to show the updated file changes in the Package Explorer view.  <br>
 
 ##### #3
-######TITLE:  A User Updates an SPDX File for an Eclipse Project
-  1. **NAME:** Update SPDX File for Eclipse Project<br>
-  2. **DESCRIPTION:** The user has open source software within an Eclipse IDE project repository and would like to update an existing SPDX file for the licensing & copyright information in the project source code<br>
+######TITLE:  A User Updates a SPDX Document for a Project File
+  1. **NAME:** Update SPDX Document for Currently Open Eclipse Project File<br>
+  2. **DESCRIPTION:** The user has new or updated open source software and copyright/licensing information within a file that is open in the Eclipse IDE editor. The user would like to update an existing SPDX document for the new licensing & copyright information in the currently open file. <br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
   4. **PRE-CONDITIONS:**<br>
-    - User must have FOSSology installed and running locally
-    - User must have DoSOCS installed and running locally
-    - There must be an existing SPDX document within the project repository to update
+    - User must have the SPDX Eclipse plugin installed and working properly.
+    - User must have new or updated  copyright/licensing information in the file that is currently open in the Eclipse editor.
   5. **POST-CONDITIONS**<br>
- - **END ON SUCCESS:** The project contains an updated SPDX document accurately reflecting the changes made in the source code, overwriting the original SPDX document that was already there.<br>
- - **END ON FAILURE:** No SPDX document is found in the project or the original SPDX document has not been modified to reflect the licensing & copyright information change(s)<br>
+ - **END ON SUCCESS:** The Eclipse project repository contains an SPDX/ directory for all SPDX documents created for this particular project. The SPDX/ directory contains a new or updated SPDX document for the currently open file in the Eclipse editor.<br>
+ - **END ON FAILURE:** No SPDX document is found in the project or the original SPDX document has not been updated to reflect the copyright/licensing information change(s)<br>
   6. **MAIN SUCCESS SCENARIO**<br>
  - **FLOW OF EVENTS:**<br>
-        1. User executes the SPDX Eclipse plugin and the plugin's UI is displayed  <br>
-        2. User specifies the path to the Eclipse project to be scanned in the SPDX plugin target input field and clicks 'Start' <br>
-        3. The SPDX plugin commands DoSOCS and FOSSology to scan the project with the options set for SPDX file output <br>
-        4. The SPDX plugin receives the new SPDX file from DoSOCS and places it in the project's directory, overwriting the original SPDX file.
+        1. User initiates the creation of a SPDX document using either the right-click popup menu or the Project dropdown menu.  <br>
+        2. User specifies the SPDX document type by selecting either the JSON, RDF, or TAG submenu buttons under the 'Generate SPDX' menu button.  <br>
+        3. The SPDX plugin commands DoSOCS to scan the currently open file.  <br>
+        4. The SPDX plugin receives the SPDX document output from DoSOCS and writes it to a .spdx file in the SPDX/ directory within the project repository - overwriting any existing document with the same name, if such a document exists.  <br>
+        5. The SPDX plugin refreshes the Eclipse instance to show the updated file changes in the Package Explorer view.  <br>
 
 <br>
 
 <a name="diagram1">Data Flow Diagram</a>
 --
 
-![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
+![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/SPDX-Eclipse-Plugin-DFD_updated.jpg)
