@@ -105,21 +105,20 @@ Listed below are the current administrators for the SPDX Eclipse Plugin and thei
 #### Cases
 
 ##### #1
-######TITLE:  A User Installs SPDX Eclipse Plugin
-  1. **NAME:** Install SPDX Eclipse Plugin<br>
-  2. **DESCRIPTION:** A developer using Eclipse IDE for open source software projects installs the SPDX Plugin for maintaining lincensing & copyright information within their source code.<br>
+######TITLE:  Install SPDX Plugin to Eclipse
+  1. **NAME:** Install SPDX Plugin to Eclipse<br>
+  2. **DESCRIPTION:** Developers using the Eclipse IDE can install the SPDX plugin by adding the [org.spdx.spdxeclipse_1.0.0.0.jar](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Plugin%20Versions/Version%201.0/org.spdx.spdxeclipse_1.0.0.0.jar) file to the eclipse/plugin/ directory.<br>
   3. **PRIMARY ACTOR(S):** The developer/user<br>
   4. **PRE-CONDITIONS:**<br>
-    - User must have Eclipse IDE installed
+    - Eclipse IDE installed
   5. **POST-CONDITIONS**<br>
- - **END ON SUCCESS:** SPDX Eclipse plugin installed successfully and is available for use<br>
- - **END ON FAILURE:** Install failed for SPDX Eclipse plugin<br>
+ - **END ON SUCCESS:** SPDX Eclipse plugin installed successfully and produces .spdx documents for the file currently open in the Eclipse editor.<br>
+ - **END ON FAILURE:** Plugin .jar file was not implemented into the Eclipse runtime environment successfully<br>
   6. **MAIN SUCCESS SCENARIO**<br>
  - **FLOW OF EVENTS:**<br>
-        1. User downloads source files in .zip format from the SPDX Eclipse Plugin Github repository<br>
-        2. User opens up the Install wizard in the Eclipse IDE using the following path starting from the Menu bar:
-          Help -> Install New Software -> Add -> Archive
-        3. User travels to where the source files were downloaded and selects the .zip file for install<br>
+        1. Download the [org.spdx.spdxeclipse_1.0.0.0.jar](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Plugin%20Versions/Version%201.0/org.spdx.spdxeclipse_1.0.0.0.jar) file from the SPDX Eclipse Plugin repository<br>
+        2. Copy or move .jar file into the eclipse/plugin/ directory under your local install of Eclipse.
+        3. Start Eclipse or if already running, do a File->Restart for the runtime engine to pickup the newly added plugin .jar file <br>
 
 ##### #2
 ######TITLE:  A User Creates an SPDX Document for a Project File
