@@ -129,10 +129,12 @@ Once you've located the ```/Plugins``` folder directory, run the following comma
 <br>
 
 #### Step #6
- copy the downloaded ```.jar``` file to the ```/Plugins``` folder via command line using the following command:
+Copy the downloaded ```.jar``` file to the ```/Plugins``` folder via command line using the following command:
 
 ```sudo cp { Enter directory to .jar file } { Enter directory to /Plugins folder }``` 
 <br>
+
+#### Step #6
 
 <br>
 
