@@ -1,4 +1,4 @@
-To install the SPDX Eclipse Plugin to your Eclipse instance, you must be running one of the following Distros:
+To install the SPDX Eclipse Plugin to your existing Eclipse instance, you must be running one of the following Distros:
 
 |&nbsp;&nbsp;Distro/Version&nbsp;&nbsp;|
 | :-------: |
