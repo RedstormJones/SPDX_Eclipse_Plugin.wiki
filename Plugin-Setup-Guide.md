@@ -101,7 +101,8 @@ Download and install the DoSOCS Application by performing the steps outlined in 
 To install the SPDX Eclipse Plugin, please perform the following steps:
 
 #### Step #1
-
+Navigate to the [Plugin Versions](https://github.com/TCF-30/SPDX_Eclipse_Plugin/tree/dev/Plugin%20Versions) page and select the a folder that corresponds to the version of the SPDX Eclipse Plugin you would like to install.
+ 
 ![Step #1](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_1.jpg)
 <br>
 
