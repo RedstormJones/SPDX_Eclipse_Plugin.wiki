@@ -99,7 +99,7 @@ Download and install the DoSOCS Application by performing the steps outlined in 
 <a name="install">Install SPDX Eclipse Plugin</a>
 --
 
-
+<br>
 
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
