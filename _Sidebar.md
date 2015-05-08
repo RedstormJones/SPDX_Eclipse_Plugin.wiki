@@ -13,7 +13,7 @@
 --
 
 [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)
- * [Install Prerequisite Software](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide/#prerequisite)
+* [Install Prerequisite Software](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide/#prerequisite)
 * [Install SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide/#install)
 * [Upgrade SPDX Eclipse Plugin](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide/#upgrade)
 
