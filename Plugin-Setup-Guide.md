@@ -106,7 +106,11 @@ Navigate to the [Plugin Versions](https://github.com/TCF-30/SPDX_Eclipse_Plugin/
 ![Step #1](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_1.jpg)
 <br>
 
+#### Step #2
+ 
+![Step #2](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_2.jpg)
 <br>
+
 
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
