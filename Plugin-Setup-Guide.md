@@ -1,14 +1,4 @@
-To setup your local version of the SPDX Eclipse Plugin please follow this step by step guide.<br><br>
-
-|&nbsp;&nbsp;[Install SPDX Eclipse Plugin](#install)&nbsp;&nbsp;|&nbsp;&nbsp;[Upgrade SPDX Eclipse Plugin](#upgrade)&nbsp;&nbsp;|
-| :-------: | :-------: |
-
-<br>
-
-<a name="install">Install SPDX Eclipse Plugin</a>
---
-
-In order to contribute to the SPDX Eclipse Plugin your development machine must be running one of the following Distros:
+To install the SPDX Eclipse Plugin to your Eclipse instance, you must be running one of the following Distros:
 
 |&nbsp;&nbsp;Distro/Version&nbsp;&nbsp;|
 | :-------: |
@@ -17,10 +7,6 @@ In order to contribute to the SPDX Eclipse Plugin your development machine must 
 | Fedora 18/19/20 |
 | RHEL6.x/CentOS |
 <br>
-
-|&nbsp;&nbsp;[Install Prerequisite Software](#prerequisite)&nbsp;&nbsp;|&nbsp;&nbsp;[Setup Development Environment](#environment)&nbsp;&nbsp;|
-| :-------: | :-------: |
-
 <br>
 
 <a name="prerequisite">Install Prerequisite Software</a>
@@ -50,7 +36,7 @@ To utilize FOSSology through it's web UI you will need to have a web server appl
 <br>
 
 #### Postgresql Database
-The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for further information.
+The SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for further information.
   - ```sudo apt-get install postgresql```
 
 <br>
@@ -68,7 +54,7 @@ DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX do
 <br>
 
 #### Perl Text::Template
-FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
+FOSSology uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
   - ```sudo perl -MCPAN -e shell```
   - ```cpan[1]> install Text::Template```
     - To exit the CPAN shell type ```'q'``` or ```'quit'``` and press enter
@@ -104,6 +90,11 @@ To install a local instance of FOSSology application, locate and click on the 'I
 Download and install the DoSOCS Application by performing the steps outlined in the Installation section of the [README.md](https://github.com/socs-dev-env/DoSOCS/blob/master/README.md) file, located within the [DoSOCS](https://github.com/socs-dev-env/DoSOCS) Github repository.
 
 <br>
+
+<a name="install">Install SPDX Eclipse Plugin</a>
+--
+
+
 
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
