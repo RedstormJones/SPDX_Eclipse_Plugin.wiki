@@ -117,6 +117,12 @@ Click on the ```View Raw``` link located in the center of the screen as outlined
 
 ![Step #3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_3.jpg)
 <br>
+
+#### Step #4
+Find the location of the ```/Plugins``` folder for your Eclipse instance.  This location varies per machine. 
+
+<br>
+
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
 
