@@ -107,6 +107,7 @@ Navigate to the [Plugin Versions](https://github.com/TCF-30/SPDX_Eclipse_Plugin/
 <br>
 
 #### Step #2
+Click on the .jar file located in the directory you selected.  Such as the file ```org.spdx.spdxeclipse_1.0.0.0.jar``` located in the screenshot below.
  
 ![Step #2](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_2.jpg)
 <br>
