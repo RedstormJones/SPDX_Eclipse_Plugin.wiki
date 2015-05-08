@@ -146,4 +146,4 @@ Listed below are the current administrators for the SPDX Eclipse Plugin and thei
 <a name="diagram1">Data Flow Diagram</a>
 --
 
-![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/SPDX-Eclipse-Plugin-DFD_updated.jpg)
+![](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/data_flow_diagram.jpg)
