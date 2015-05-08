@@ -10,16 +10,15 @@ Configuration
 #####Configure Development Machine
 
 - ~~**Configure:** FOSSology + SPDX Local Instance ([#50](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/50))~~
-- **Configure:** DoSOCS Local Instance ([#65](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/65))
-- **Configure:** SPDX Eclipse Plugin Local Instance ([#53](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/53))
+- ~~**Configure:** DoSOCS Local Instance ([#65](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/65))~~
+- ~~**Configure:** SPDX Eclipse Plugin Local Instance ([#53](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/53))~~
 
 Development
 -----------
 
 - ~~Add src/utils Folder ([#88](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/88))~~
-- Add Popup Menu ([#87](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/87))
-- Add Right Click Menu Option ([#84](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/84))
-- Add Clickable Menu Option ([#85](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/85))
+- ~~Add Right Click Menu Option ([#84](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/84))~~
+- ~~Add Clickable Menu Option ([#85](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/85))~~
 
 Documentation
 -------------
@@ -42,16 +41,15 @@ Documentation
 - ~~Update Roles Wiki Page ([#89](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/89))~~
 - ~~Update Stakeholder Wiki Page ([#77](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/77), [#78](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/78), [#79](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/79))~~
 - ~~Update Communication Plan Wiki Page ([#90](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/90))~~
-- Update Use Cases ([#81](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/81))
-- Update Use Cases ([#80](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/80))
-- Update Data Flow Diagram ([#76](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/76))
+- ~~Update Use Cases ([#81](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/81))~~
+- ~~Update Data Flow Diagram ([#76](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/76))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Plugin Setup Guide](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Plugin-Setup-Guide)
 
-- Add Install SPDX Eclipse Plugin Section ([#97](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/97))
-- Add Upgrade SPDX Eclipse Plugin Section ([#98](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/98))
+- ~~Add Install SPDX Eclipse Plugin Section ([#97](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/97))~~
+- ~~Add Upgrade SPDX Eclipse Plugin Section ([#98](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/98))~~
 
 #####[SPDX Eclipse Plugin Wiki](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki) > [Project & Community](https://github.com/TCF-30/SPDX_Eclipse_Plugin/wiki/Project-&-Community)
 
 - ~~Update Contributor License Agreement ([#82](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/82))~~
-- Add Configure Development Environment Section ([#86](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/86))
+- ~~Add Configure Development Environment Section ([#86](https://github.com/TCF-30/SPDX_Eclipse_Plugin/issues/86))~~
