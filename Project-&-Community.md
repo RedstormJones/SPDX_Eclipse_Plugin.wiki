@@ -39,7 +39,7 @@ In order to contribute to the SPDX Eclipse Plugin your development machine must 
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
-To simplify the configuration process, please install or ensure the following applications/services have been installed on your in the local development environment by stepping through the listed command(s) or bullet instructions: 
+To simplify the configuration process, please install or ensure the following applications/services have been installed on your in the local development environment by stepping through the listed command(s) or bulleted instructions: 
 
 <br>
 #### Java Development Kit (JDK) -- Version 1.8 
@@ -63,7 +63,7 @@ To utilize FOSSology through it's web UI you will need to have a web server appl
 <br>
 
 #### Postgresql Database
-The FOSSology+SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for further information.
+The SPDX Eclipse Plugin (and [FOSSology](https://github.com/fossology/fossology) in general) utilizes a relational database for accessing, storing and updating scanned licensing information. See the [Postgresql install guides](https://wiki.postgresql.org/wiki/Detailed_installation_guides) for further information.
   - ```sudo apt-get install postgresql```
 
 <br>
@@ -81,7 +81,7 @@ DoSOCS utilizes a MySQL relational database for caching recently scanned SPDX do
 <br>
 
 #### Perl Text::Template
-FOSSology+SPDX uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
+FOSSology uses perl's text template capabilities to consistently format documents used for licensing information processing and output. Install perl's text template by following the commands below:
   - ```sudo perl -MCPAN -e shell```
   - ```cpan[1]> install Text::Template```
     - To exit the CPAN shell type ```'q'``` or ```'quit'``` and press enter
