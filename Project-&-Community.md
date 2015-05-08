@@ -114,7 +114,7 @@ To install a local instance of FOSSology application, locate and click on the 'I
 <br>
 
 #### DoSOCS
-Download and install the DoSOCS Application by performing the steps outlined in the Installation section of the [README.md](https://github.com/socs-dev-env/DoSOCS/blob/master/README.md) file, in the [DoSOCS](https://github.com/socs-dev-env/DoSOCS) Github repository.
+Download and install the DoSOCS Application by performing the steps outlined in the Installation section of the [README.md](https://github.com/socs-dev-env/DoSOCS/blob/master/README.md) file, located within the [DoSOCS](https://github.com/socs-dev-env/DoSOCS) Github repository.
 
 <br>
 
