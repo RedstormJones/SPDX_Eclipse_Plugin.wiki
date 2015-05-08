@@ -95,7 +95,7 @@ A text editor will be needed to modify configuration files during the installati
 <br>
 
 #### Git
-To ensure that you will be able to download the FOSS0logy+SPDX module source files onto your machine, run the following command and install basic git tools:
+To ensure that you will be able to properly install the DoSOCS application, please run the following command to install git:
   - **sudo apt-get install git**
 
 <br>
