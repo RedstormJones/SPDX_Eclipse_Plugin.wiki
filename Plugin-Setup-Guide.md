@@ -113,6 +113,7 @@ Click on the .jar file located in the directory you selected.  Such as the file 
 <br>
 
 #### Step #3
+Click on the ```View Raw``` link located in the center of the screen as outlined in the screenshot below.  Clicking this link will download the .jar file to your designated downloads folder location for your internet browser.
 
 ![Step #3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_3.jpg)
 <br>
