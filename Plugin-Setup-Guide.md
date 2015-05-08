@@ -112,7 +112,10 @@ Click on the .jar file located in the directory you selected.  Such as the file 
 ![Step #2](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_2.jpg)
 <br>
 
+#### Step #3
 
+![Step #3](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_3.jpg)
+<br>
 <a name="upgrade">Upgrade SPDX Eclipse Plugin</a>
 --
 
