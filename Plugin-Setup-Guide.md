@@ -123,7 +123,7 @@ Find the location of the ```/Plugins``` folder for your Eclipse instance.  This 
 <br>
 
 #### Step #5
-Once you've located the ```/Plugins``` folder directory, run the following command on that folder:
+Once you've located the ```/Plugins``` folder directory, run the following command via command line on that folder:
 
 ```chmod 744 { Enter directory to /Plugins folder }```
 <br>
