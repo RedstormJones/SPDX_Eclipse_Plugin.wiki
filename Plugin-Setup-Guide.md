@@ -17,7 +17,7 @@ To install the SPDX Eclipse Plugin to your existing Eclipse instance, you must b
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
-To simplify the configuration process, please install or ensure the following applications/services have been installed on your in the local development environment by stepping through the listed command(s) or bullet instructions: 
+To simplify the configuration process, please install or ensure the following applications/services have been installed on your in the local machine by stepping through the listed command(s) or bulleted instructions: 
 
 <br>
 #### Java Development Kit (JDK) -- Version 1.8 
