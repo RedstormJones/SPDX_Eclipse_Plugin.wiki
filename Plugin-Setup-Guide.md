@@ -102,7 +102,8 @@ To install the SPDX Eclipse Plugin, please perform the following steps:
 
 #### Step #1
 
-
+![Step #1](https://github.com/TCF-30/SPDX_Eclipse_Plugin/blob/dev/Assets/Images/install_plugin/Step_1.jpg)
+<br>
 
 <br>
 
