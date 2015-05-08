@@ -9,6 +9,8 @@ To install the SPDX Eclipse Plugin to your existing Eclipse instance, you must b
 <br>
 <br>
 
+First begin by installing all prerequisite software
+
 <a name="prerequisite">Install Prerequisite Software</a>
 --
 
