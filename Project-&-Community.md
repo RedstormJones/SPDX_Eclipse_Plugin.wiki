@@ -107,12 +107,13 @@ To install python2.7 run the following command:
 <br>
 
 #### FOSSology
-To install a local instance of FOSSology, locate and click on the 'Install/Upgrade' link corresponding to the 'Distro/Version' running on your machine at the [FOSSology 2.6 installation webpage](http://www.fossology.org/projects/fossology/wiki/Install_2_6), and follow the directions listed.
+To install a local instance of FOSSology application, locate and click on the 'Install/Upgrade' link corresponding to the 'Distro/Version' running on your machine at the [FOSSology 2.6 installation webpage](http://www.fossology.org/projects/fossology/wiki/Install_2_6), and follow the directions listed.
 
 - For additional information on FOSSology installation and configuration visit the [FOSSology Wiki](http://www.fossology.org/projects/fossology/wiki/).
 
 <br>
 
+#### DoSOCS
 Download and install the DoSOCS Application by performing the steps outlined in the Installation section of the [README.md](https://github.com/socs-dev-env/DoSOCS/blob/master/README.md) file, in the [DoSOCS](https://github.com/socs-dev-env/DoSOCS) Github repository.
 
 <br>
