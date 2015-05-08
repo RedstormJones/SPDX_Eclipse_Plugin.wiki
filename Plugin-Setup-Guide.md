@@ -120,6 +120,19 @@ Click on the ```View Raw``` link located in the center of the screen as outlined
 
 #### Step #4
 Find the location of the ```/Plugins``` folder for your Eclipse instance.  This location varies per machine. 
+<br>
+
+#### Step #5
+Once you've located the ```/Plugins``` folder directory, run the following command on that folder:
+
+```chmod 744 { Enter directory to /Plugins folder }```
+<br>
+
+#### Step #6
+ copy the downloaded ```.jar``` file to the ```/Plugins``` folder via command line using the following command:
+
+```sudo cp ``` 
+<br>
 
 <br>
 
