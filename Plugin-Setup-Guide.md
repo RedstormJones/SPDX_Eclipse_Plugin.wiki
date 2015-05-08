@@ -134,7 +134,9 @@ Copy the downloaded ```.jar``` file to the ```/Plugins``` folder via command lin
 ```sudo cp { Enter directory to .jar file } { Enter directory to /Plugins folder }``` 
 <br>
 
-#### Step #6
+#### Step #7
+Shutdown and Restart or Restart your Eclipse instance.  Once Eclipse has been restarted, the SPDX has been successfully installed.
+<br>
 
 <br>
 
